@@ -1,0 +1,7 @@
+{
+ "text": "{\"claims\": [{\"measure\": \"b10.minimum_wage_met\", \"document\": \"hr.xlsx\", \"location\": \"Training and safety!row 4\", \"quote\": \"All pay at or above minimum wage | yes\", \"amount\": null, \"text\": null, \"flag\": true, \"unit\": null, \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": null, \"gender\": null}, {\"measure\": \"item.training_hours\", \"document\": \"hr.xlsx\", \"location\": \"Training and safety!row 5\", \"quote\": \"Total training hours | 132\", \"amount\": \"132\", \"text\": null, \"flag\": null, \"unit\": null, \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": null, \"gender\": null}]}",
+ "prompt_tokens": 1020,
+ "completion_tokens": 3251,
+ "cost_usd": 0.0,
+ "seconds": 12.4
+}

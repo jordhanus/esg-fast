@@ -1,0 +1,7 @@
+{
+ "text": "{\"claims\": [{\"measure\": \"b10.collective_bargaining_pct\", \"document\": \"hr_overzicht.xlsx\", \"location\": \"Opleiding en veiligheid!row 4\", \"quote\": \"Dekking collectieve arbeidsovereenkomst (%) | 100\", \"amount\": \"100\", \"text\": null, \"flag\": null, \"unit\": \"%\", \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": null, \"gender\": null}, {\"measure\": \"b10.minimum_wage_met\", \"document\": \"hr_overzicht.xlsx\", \"location\": \"Opleiding en veiligheid!row 5\", \"quote\": \"Alle lonen minstens het minimumloon | ja\", \"amount\": null, \"text\": null, \"flag\": true, \"unit\": null, \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": null, \"gender\": null}, {\"measure\": \"item.training_hours\", \"document\": \"hr_overzicht.xlsx\", \"location\": \"Opleiding en veiligheid!row 6\", \"quote\": \"Totaal opleidingsuren | 610\", \"amount\": \"610\", \"text\": null, \"flag\": null, \"unit\": null, \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": null, \"gender\": null}]}",
+ "prompt_tokens": 962,
+ "completion_tokens": 3165,
+ "cost_usd": 0.0,
+ "seconds": 13.1
+}

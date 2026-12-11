@@ -1,0 +1,7 @@
+{
+ "text": "{\"claims\": [{\"measure\": \"b2.practices\", \"document\": \"sustainability_memo.pdf\", \"location\": \"[page 1]\", \"quote\": \"We have sustainability practices in daily operations.\", \"amount\": null, \"text\": null, \"flag\": true, \"unit\": null, \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": null, \"gender\": null}, {\"measure\": \"b2.policies\", \"document\": \"sustainability_memo.pdf\", \"location\": \"[page 1]\", \"quote\": \"We have no sustainability policies.\", \"amount\": null, \"text\": null, \"flag\": false, \"unit\": null, \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": null, \"gender\": null}, {\"measure\": \"b2.future_initiatives\", \"document\": \"sustainability_memo.pdf\", \"location\": \"[page 1]\", \"quote\": \"Future initiatives are being implemented.\", \"amount\": null, \"text\": null, \"flag\": true, \"unit\": null, \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": null, \"gender\": null}, {\"measure\": \"b2.targets\", \"document\": \"sustainability_memo.pdf\", \"location\": \"[page 1]\", \"quote\": \"No targets are set.\", \"amount\": null, \"text\": null, \"flag\": false, \"unit\": null, \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": null, \"gender\": null}]}",
+ "prompt_tokens": 1572,
+ "completion_tokens": 2198,
+ "cost_usd": 0.0,
+ "seconds": 8.5
+}

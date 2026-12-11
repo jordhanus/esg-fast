@@ -41,4 +41,12 @@ All tests pass, a fresh-context review is done, results are filled in, and the a
 
 ## 6. Results
 
-Not run yet.
+Run on 2026-12-11, locally, after steps 1 to 6.
+
+| Test | Result |
+|---|---|
+| TEST-1 to TEST-9 | Pass |
+| TEST-10 | **Open: approver.** `eval/reports/pilot.md` says go: 114 of 114 present development datapoints correct per disclosure, 113 with one prompt, 112 with the rules |
+| TEST-11 | Partly: a recording that no longer matches fails the tests. The score gate is step 7 |
+
+Steps 7 (held-out run, accepted scores, CI gate) and the fresh-context review are not done.

@@ -1,0 +1,7 @@
+{
+ "text": "{\"claims\": [{\"measure\": \"item.water_withdrawn\", \"document\": \"water.csv\", \"location\": \"[row 2]\", \"quote\": \"2025-Q1 | afname | 85\", \"amount\": \"85\", \"text\": null, \"flag\": null, \"unit\": \"m3\", \"year\": 2025, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": null, \"gender\": null}, {\"measure\": \"item.water_withdrawn\", \"document\": \"water.csv\", \"location\": \"[row 3]\", \"quote\": \"2025-Q2 | afname | 140\", \"amount\": \"140\", \"text\": null, \"flag\": null, \"unit\": \"m3\", \"year\": 2025, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": null, \"gender\": null}, {\"measure\": \"item.water_withdrawn\", \"document\": \"water.csv\", \"location\": \"[row 4]\", \"quote\": \"2025-Q3 | afname | 190\", \"amount\": \"190\", \"text\": null, \"flag\": null, \"unit\": \"m3\", \"year\": 2025, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": null, \"gender\": null}, {\"measure\": \"item.water_withdrawn\", \"document\": \"water.csv\", \"location\": \"[row 5]\", \"quote\": \"2025-Q4 | afname | 90\", \"amount\": \"90\", \"text\": null, \"flag\": null, \"unit\": \"m3\", \"year\": 2025, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": null, \"gender\": null}]}",
+ "prompt_tokens": 815,
+ "completion_tokens": 2609,
+ "cost_usd": 0.0,
+ "seconds": 16.4
+}

@@ -22,8 +22,9 @@ GO_SHARE = 0.70
 METHODS = ("per disclosure", "one prompt", "rules")
 LIMITS = (
     "Three invented development companies, with documents far cleaner and shorter than real ones. "
-    "The prompts and the rules were written with these documents in view, so these scores say "
-    "little about unseen wording. Each trap has one or two cases. One run per method with one "
+    "The prompts, the calculations and the rules were written with these documents and their "
+    "answers in view, so these scores say little about unseen wording. "
+    "Each trap has one or two cases. One run per method with one "
     "free model; another run of the same model may answer differently."
 )
 
