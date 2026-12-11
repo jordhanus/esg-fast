@@ -11,7 +11,7 @@ from reportlab.pdfgen import canvas
 
 from vsdraft.catalogue import load_catalogue
 from vsdraft.companies import SETS, Answer, Facts, Source, load_companies
-from vsdraft.reader import join_cells
+from vsdraft.reader import join_cells, read_document
 from vsdraft.wording import WORDING
 
 rl_config.invariant = 1  # same input, same PDF bytes
@@ -25,6 +25,10 @@ def number(value: float, language: str) -> str:
     if language == "nl":
         text = text.translate(str.maketrans(",.", ".,"))
     return text
+
+
+def _rows(places: dict[str, str]) -> dict[str, str]:
+    return {where: text.rstrip(" |") for where, text in places.items()}
 
 
 class Builder:
@@ -58,8 +62,10 @@ class Builder:
 
     def save(self, folder: Path) -> None:
         folder.mkdir(parents=True, exist_ok=True)
+        wanted = {*self.pdfs, *self.tables, *self.books}
         for old in folder.iterdir():
-            old.unlink()
+            if old.name not in wanted:
+                old.unlink()
         for name, pages in self.pdfs.items():
             pdf = canvas.Canvas(str(folder / name), pagesize=A4)
             for page in pages:
@@ -78,7 +84,15 @@ class Builder:
                 sheet = book.create_sheet(title)
                 for row in rows:
                     sheet.append(row)
-            book.save(folder / name)
+            # A workbook file carries timestamps: keep the old one if its content is the same.
+            target = folder / name
+            expected = {
+                f"{title}!row {n}": join_cells(row)
+                for title, rows in sheets.items()
+                for n, row in enumerate(rows, 1)
+            }
+            if not target.exists() or _rows(read_document(target)) != _rows(expected):
+                book.save(target)
 
 
 def value(v, sources: list[Source], accepted: list[str] = ()) -> Answer:
@@ -262,13 +276,9 @@ def build(facts: Facts) -> tuple[Builder, dict[str, Answer]]:
         answers["b10.minimum_wage_met"] = value(
             hr.minimum_wage_met, [indicator("minimum_wage_met", shown)]
         )
-    if hr.training_hours is None:
-        answers["b10.training_hours_avg"] = GAP
-    else:
-        source = indicator("training_hours", hr.training_hours)
-        answers["b10.training_hours_avg"] = value(
-            round(hr.training_hours / headcount, 2), [source] + [src for _, src in staff]
-        )
+    hours = None
+    if hr.training_hours is not None:
+        hours = indicator("training_hours", hr.training_hours)
     answers["b10.gender_pay_gap_pct"] = (
         value(hr.gender_pay_gap_pct, [indicator("gender_pay_gap_pct", hr.gender_pay_gap_pct)])
         if hr.gender_pay_gap_pct is not None
@@ -283,11 +293,27 @@ def build(facts: Facts) -> tuple[Builder, dict[str, Answer]]:
         in_profile = stated("employee_count", shown)
         sources = [in_profile] + sources
     if conflict:
+        if not p.employee_count:
+            raise ValueError(f"{facts.id}: a headcount conflict needs it stated in the profile")
         answers["b1.employee_count"] = Answer(
             status="conflict", conflict_values=[headcount, conflict.other], sources=sources
         )
     else:
         answers["b1.employee_count"] = value(headcount, sources)
+
+    # The average depends on the headcount, so a disputed headcount disputes it too.
+    if hours is None:
+        answers["b10.training_hours_avg"] = GAP
+    elif conflict:
+        answers["b10.training_hours_avg"] = Answer(
+            status="conflict",
+            conflict_values=[round(hr.training_hours / n, 2) for n in (headcount, conflict.other)],
+            sources=[hours, *sources],
+        )
+    else:
+        answers["b10.training_hours_avg"] = value(
+            round(hr.training_hours / headcount, 2), [hours, *sources]
+        )
 
     # Sustainability memo
     policy = facts.policy

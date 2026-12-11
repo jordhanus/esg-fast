@@ -5,7 +5,7 @@ import socket
 
 from vsdraft import baseline
 from vsdraft.companies import SETS, load_companies
-from vsdraft.evaluate import ACCEPTED, LIMITS, evaluate, regressions, render
+from vsdraft.evaluate import ACCEPTED, LIMITS, REPORT, evaluate, regressions, render
 from vsdraft.reader import read_documents
 
 
@@ -27,7 +27,14 @@ def test_report_states_the_limits():
 def test_gate_flags_each_kind_of_drop():
     scores = evaluate()
     assert regressions(scores, scores) == []
-    for field, change in (("correct", -1), ("invented", 1), ("unsupported", 1), ("present", 1)):
+    for field, change in (
+        ("correct", -1),
+        ("wrong", 1),
+        ("invented", 1),
+        ("unsupported", 1),
+        ("evidence_found", -1),
+        ("present", 1),
+    ):
         worse = copy.deepcopy(scores)
         worse["dev"]["overall"][field] += change
         assert regressions(worse, scores), field
@@ -37,5 +44,13 @@ def test_gate_flags_each_kind_of_drop():
     assert regressions(worse, scores)
 
 
-def test_accepted_scores_are_committed():
+def test_gate_flags_changed_test_data():
+    scores = evaluate()
+    changed = copy.deepcopy(scores)
+    changed["dev"]["data"] = "something else"
+    assert regressions(changed, scores)
+
+
+def test_accepted_scores_and_report_are_committed_and_current():
     assert ACCEPTED.exists()
+    assert REPORT.read_text("utf-8") == render(evaluate())

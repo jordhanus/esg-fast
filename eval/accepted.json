@@ -1,10 +1,11 @@
 {
  "dev": {
+  "data": "cce4dbd58846d950",
   "overall": {
    "present": 114,
    "absent": 24,
-   "correct": 113,
-   "wrong": 1,
+   "correct": 112,
+   "wrong": 2,
    "missed": 0,
    "unsupported": 0,
    "correct_absent": 24,
@@ -148,8 +149,8 @@
    "B10": {
     "present": 8,
     "absent": 4,
-    "correct": 8,
-    "wrong": 0,
+    "correct": 7,
+    "wrong": 1,
     "missed": 0,
     "unsupported": 0,
     "correct_absent": 4,
@@ -183,17 +184,18 @@
   }
  },
  "heldout": {
+  "data": "012bddf2be96b21d",
   "overall": {
    "present": 77,
    "absent": 15,
-   "correct": 30,
-   "wrong": 0,
-   "missed": 47,
+   "correct": 8,
+   "wrong": 2,
+   "missed": 67,
    "unsupported": 0,
    "correct_absent": 15,
    "invented": 0,
-   "claimed": 30,
-   "evidence_found": 30,
+   "claimed": 10,
+   "evidence_found": 10,
    "traps": {
     "conflict": [
      0,
@@ -208,7 +210,7 @@
      2
     ],
     "wrong_unit": [
-     1,
+     0,
      1
     ],
     "wrong_year": [
@@ -239,30 +241,30 @@
    "B2": {
     "present": 10,
     "absent": 0,
-    "correct": 10,
+    "correct": 0,
     "wrong": 0,
-    "missed": 0,
+    "missed": 10,
     "unsupported": 0,
     "correct_absent": 0,
     "invented": 0,
-    "claimed": 10,
-    "evidence_found": 10,
+    "claimed": 0,
+    "evidence_found": 0,
     "traps": {}
    },
    "B3": {
     "present": 14,
     "absent": 0,
-    "correct": 6,
+    "correct": 0,
     "wrong": 0,
-    "missed": 8,
+    "missed": 14,
     "unsupported": 0,
     "correct_absent": 0,
     "invented": 0,
-    "claimed": 6,
-    "evidence_found": 6,
+    "claimed": 0,
+    "evidence_found": 0,
     "traps": {
      "wrong_unit": [
-      1,
+      0,
       1
      ],
      "wrong_year": [
@@ -274,27 +276,27 @@
    "B6": {
     "present": 2,
     "absent": 4,
-    "correct": 2,
+    "correct": 0,
     "wrong": 0,
-    "missed": 0,
+    "missed": 2,
     "unsupported": 0,
     "correct_absent": 4,
     "invented": 0,
-    "claimed": 2,
-    "evidence_found": 2,
+    "claimed": 0,
+    "evidence_found": 0,
     "traps": {}
    },
    "B7": {
     "present": 10,
     "absent": 2,
-    "correct": 10,
-    "wrong": 0,
-    "missed": 0,
+    "correct": 6,
+    "wrong": 2,
+    "missed": 2,
     "unsupported": 0,
     "correct_absent": 2,
     "invented": 0,
-    "claimed": 10,
-    "evidence_found": 10,
+    "claimed": 8,
+    "evidence_found": 8,
     "traps": {
      "missing": [
       1,

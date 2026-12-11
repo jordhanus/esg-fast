@@ -2,7 +2,7 @@
 id: VALIDATION-FEAT-001-01
 type: validation
 parent: FEAT-001-01
-status: Approved
+status: Review
 ---
 
 # Validation: test companies and evaluation
@@ -28,7 +28,7 @@ Nothing exists yet. After this feature, a change to the catalogue, answer sheets
 
 ## 3. Quality
 
-The baseline scores are the starting point for later features. Current values: UNKNOWN, to be measured by the implementer in step 6.
+The baseline scores are the starting point for later features: 98% of present datapoints correct on development wording, 10% on held-out wording. Details and limits in `eval/reports/baseline.md`.
 
 ## 4. Rollback
 
@@ -40,4 +40,17 @@ All tests pass, a fresh-context review is done, the results below are filled in,
 
 ## 6. Results
 
-Empty until implementation.
+Run on 2026-12-11, locally. The pipeline has not run on GitHub yet: there is no remote.
+
+| Test | Result |
+|---|---|
+| TEST-1 | Pass |
+| TEST-2 | **Open: approver**. Parts left out of the listed disclosures are named at the top of `catalogue.yaml` |
+| TEST-3 to TEST-9 | Pass |
+| TEST-10 | Pass locally: an accepted score raised by one gave `FAIL dev: correct fell` and exit 1; a deliberately failing test made `make test` exit 1 |
+
+### Review with fresh context
+
+An agent reviewed the first implementation and found, among other things, that the gate ignored wrong values, that any claimed conflict scored as correct, that an average silently used one side of a disputed headcount, and that the held-out layout reused development sentences. All were fixed with tests before this result. The held-out baseline fell from 39% to 10% with its own wording.
+
+Changed on the way, beyond the requirements: a claim counts as correct only if it cites a line that supports it.

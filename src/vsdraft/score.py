@@ -38,6 +38,22 @@ def _matches(datapoint: str, answer: Answer, prediction: Prediction) -> bool:
     return isinstance(got, str) and _normal(got) in spellings
 
 
+def _points_at(evidence, source) -> bool:
+    """Does the quote come from this source line, and is it more than a crumb of it?"""
+    if (evidence.document, evidence.location) != (source.document, source.location):
+        return False
+    quote, line = _normal(evidence.quote), _normal(source.quote)
+    return (quote in line and len(quote) >= min(8, len(line))) or line in quote
+
+
+def _supports(answer: Answer, prediction: Prediction) -> bool:
+    """A value must cite one of its sources; a conflict must cite every document involved."""
+    cited = {s.document for e in prediction.evidence for s in answer.sources if _points_at(e, s)}
+    if answer.status == "conflict":
+        return cited == {s.document for s in answer.sources}
+    return bool(cited)
+
+
 def _outcome(datapoint: str, answer: Answer, prediction: Prediction | None, found: bool) -> str:
     status = prediction.status if prediction else "gap"
     claimed = status in ("value", "conflict")
@@ -52,7 +68,7 @@ def _outcome(datapoint: str, answer: Answer, prediction: Prediction | None, foun
         return "wrong"
     if status == "value" and not _matches(datapoint, answer, prediction):
         return "wrong"
-    return "correct" if found else "unsupported"
+    return "correct" if found and _supports(answer, prediction) else "unsupported"
 
 
 def score(

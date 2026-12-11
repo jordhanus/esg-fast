@@ -2,7 +2,7 @@
 id: PLAN-FEAT-001-01
 type: plan
 parent: FEAT-001-01
-status: Approved
+status: Review
 ---
 
 # Plan: test companies and evaluation

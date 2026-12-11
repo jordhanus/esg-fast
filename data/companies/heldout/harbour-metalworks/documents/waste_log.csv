@@ -1,5 +1,5 @@
 month,stream,dangerous,amount,unit,route
-2025-02,metal offcuts,no,38400,kg,recycling
-2025-05,cutting fluids,yes,2150,kg,landfill
-2025-08,mixed waste,no,6900,kg,incineration
-2025-11,metal offcuts,no,41250,kg,recycling
+2025-02,metal offcuts,no,38400,kg,recovered
+2025-05,cutting fluids,yes,2150,kg,buried
+2025-08,mixed waste,no,6900,kg,burnt
+2025-11,metal offcuts,no,41250,kg,recovered

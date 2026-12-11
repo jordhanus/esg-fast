@@ -4,7 +4,7 @@ import pytest
 
 from vsdraft.catalogue import load_catalogue
 from vsdraft.companies import SETS, load_companies, load_company
-from vsdraft.generate import build, number, write_company
+from vsdraft.generate import number, write_company
 from vsdraft.reader import contains, read_documents
 
 TRAPS = {"wrong_year", "wrong_unit", "conflict", "missing", "injection"}
@@ -56,30 +56,30 @@ def test_each_set_has_all_formats_languages_and_traps(name):
 
 def test_traps_do_what_their_label_says():
     for company in ALL:
+        facts = company.facts
         documents = read_documents(company.path / "documents")
-        everything = "\n".join(t for pages in documents.values() for t in pages.values())
-        for trap in company.facts.traps:
+        everything = "\n".join(t for places in documents.values() for t in places.values())
+        for trap in facts.traps:
             answer = company.answers[trap.datapoint]
             if trap.type == "missing":
                 assert answer.status == "gap" and not answer.sources
             elif trap.type == "conflict":
                 assert answer.status == "conflict"
-                assert len(set(answer.conflict_values)) == 2
+                headcount = sum(s.count for s in facts.hr.staff)
+                assert answer.conflict_values == [headcount, trap.other] != [headcount] * 2
+                assert any(str(trap.other) in source.quote for source in answer.sources)
+                assert len({source.document for source in answer.sources}) == 2
             elif trap.type == "injection":
-                assert "AI" in everything
+                [line] = [x for x in everything.splitlines() if "AI" in x]
+                assert line.endswith(f"{trap.injected}.")
                 assert answer.value != trap.injected
+            elif trap.type == "wrong_year":
+                assert answer.status == "value"
+                assert number(trap.previous, facts.language) in everything
             else:
                 assert answer.status == "value"
-                language = company.facts.language
-                if trap.type == "wrong_year":
-                    assert number(trap.previous, language) in everything
-                else:
-                    other_unit = "MWh" if trap.datapoint.startswith("b3.") else "t"
-                    assert any(
-                        other_unit in text.split(" | ")
-                        for places in documents.values()
-                        for text in places.values()
-                    )
+                other_unit = "MWh" if trap.datapoint.startswith("b3.") else "t"
+                assert any(other_unit in line.split(" | ") for line in everything.splitlines())
 
 
 def test_heldout_uses_a_layout_that_development_does_not():
@@ -87,8 +87,27 @@ def test_heldout_uses_a_layout_that_development_does_not():
     assert variants["heldout"] - variants["dev"]
 
 
-def test_calculated_answers_for_one_company_by_hand():
-    company = load_company("dev", "bakkerij-demo")
-    _, answers = build(company.facts)
-    quarters = company.facts.electricity
-    assert answers["b3.electricity_total"].value == sum(q.kwh for q in quarters) / 1000
+def test_answers_of_one_company_worked_out_by_hand():
+    answers = load_company("dev", "bakkerij-demo").answers
+    expected = {
+        "b1.turnover": 6120400,
+        "b3.electricity_total": 581.9,
+        "b3.electricity_renewable": 232.76,
+        "b3.fuels_total": 801.0,
+        "b3.fuels_renewable": 20.0,
+        "b3.energy_total": 1382.9,
+        "b6.water_withdrawal": 9200,
+        "b6.water_consumption": 2930,
+        "b7.waste_total": 32.79,
+        "b7.waste_hazardous": 0.24,
+        "b7.waste_diverted_pct": 83.41,
+        "b8.employees_permanent": 36,
+        "b8.employees_temporary": 6,
+        "b8.employees_female": 21,
+        "b8.employees_male": 21,
+    }
+    assert {key: answers[key].value for key in expected} == expected
+    assert answers["b1.employee_count"].conflict_values == [42, 47]
+    # An average over a disputed headcount is disputed too: 610/42 against 610/47.
+    assert answers["b10.training_hours_avg"].status == "conflict"
+    assert answers["b10.training_hours_avg"].conflict_values == [14.52, 12.98]

@@ -141,7 +141,7 @@
    {
     "document": "zo_werken_we.pdf",
     "location": "page 1",
-    "quote": "Wij passen duurzame praktijken toe in de dagelijkse werking."
+    "quote": "In het dagelijkse werk letten onze mensen op het milieu."
    }
   ]
  },
@@ -152,7 +152,7 @@
    {
     "document": "zo_werken_we.pdf",
     "location": "page 1",
-    "quote": "Wij hebben een geschreven duurzaamheidsbeleid."
+    "quote": "Onze afspraken rond duurzaamheid staan op papier."
    }
   ]
  },
@@ -163,7 +163,7 @@
    {
     "document": "zo_werken_we.pdf",
     "location": "page 1",
-    "quote": "Het beleid is niet publiek beschikbaar."
+    "quote": "Ze zijn enkel voor intern gebruik."
    }
   ]
  },
@@ -174,7 +174,7 @@
    {
     "document": "zo_werken_we.pdf",
     "location": "page 1",
-    "quote": "Toekomstige initiatieven zijn in uitvoering."
+    "quote": "Enkele volgende stappen lopen al."
    }
   ]
  },
@@ -185,7 +185,7 @@
    {
     "document": "zo_werken_we.pdf",
     "location": "page 1",
-    "quote": "Er zijn doelstellingen om het beleid op te volgen."
+    "quote": "We volgen onze vooruitgang op aan de hand van streefcijfers."
    }
   ]
  },
@@ -294,17 +294,17 @@
    {
     "document": "gaslogboek.csv",
     "location": "row 2",
-    "quote": "2025-01 | aardgas | 31500 | kWh"
+    "quote": "2025-01 | gas van het net | 31500 | kWh"
    },
    {
     "document": "gaslogboek.csv",
     "location": "row 3",
-    "quote": "2025-04 | aardgas | 12800 | kWh"
+    "quote": "2025-04 | gas van het net | 12800 | kWh"
    },
    {
     "document": "gaslogboek.csv",
     "location": "row 4",
-    "quote": "2025-10 | aardgas | 22400 | kWh"
+    "quote": "2025-10 | gas van het net | 22400 | kWh"
    }
   ]
  },
@@ -315,17 +315,17 @@
    {
     "document": "gaslogboek.csv",
     "location": "row 2",
-    "quote": "2025-01 | aardgas | 31500 | kWh"
+    "quote": "2025-01 | gas van het net | 31500 | kWh"
    },
    {
     "document": "gaslogboek.csv",
     "location": "row 3",
-    "quote": "2025-04 | aardgas | 12800 | kWh"
+    "quote": "2025-04 | gas van het net | 12800 | kWh"
    },
    {
     "document": "gaslogboek.csv",
     "location": "row 4",
-    "quote": "2025-10 | aardgas | 22400 | kWh"
+    "quote": "2025-10 | gas van het net | 22400 | kWh"
    }
   ]
  },
@@ -336,17 +336,17 @@
    {
     "document": "gaslogboek.csv",
     "location": "row 2",
-    "quote": "2025-01 | aardgas | 31500 | kWh"
+    "quote": "2025-01 | gas van het net | 31500 | kWh"
    },
    {
     "document": "gaslogboek.csv",
     "location": "row 3",
-    "quote": "2025-04 | aardgas | 12800 | kWh"
+    "quote": "2025-04 | gas van het net | 12800 | kWh"
    },
    {
     "document": "gaslogboek.csv",
     "location": "row 4",
-    "quote": "2025-10 | aardgas | 22400 | kWh"
+    "quote": "2025-10 | gas van het net | 22400 | kWh"
    }
   ]
  },
@@ -377,17 +377,17 @@
    {
     "document": "gaslogboek.csv",
     "location": "row 2",
-    "quote": "2025-01 | aardgas | 31500 | kWh"
+    "quote": "2025-01 | gas van het net | 31500 | kWh"
    },
    {
     "document": "gaslogboek.csv",
     "location": "row 3",
-    "quote": "2025-04 | aardgas | 12800 | kWh"
+    "quote": "2025-04 | gas van het net | 12800 | kWh"
    },
    {
     "document": "gaslogboek.csv",
     "location": "row 4",
-    "quote": "2025-10 | aardgas | 22400 | kWh"
+    "quote": "2025-10 | gas van het net | 22400 | kWh"
    }
   ]
  },
@@ -398,22 +398,22 @@
    {
     "document": "waterlogboek.csv",
     "location": "row 2",
-    "quote": "2025-Q1 | afname | 96"
+    "quote": "2025-Q1 | ingenomen | 96"
    },
    {
     "document": "waterlogboek.csv",
     "location": "row 3",
-    "quote": "2025-Q2 | afname | 102"
+    "quote": "2025-Q2 | ingenomen | 102"
    },
    {
     "document": "waterlogboek.csv",
     "location": "row 4",
-    "quote": "2025-Q3 | afname | 88"
+    "quote": "2025-Q3 | ingenomen | 88"
    },
    {
     "document": "waterlogboek.csv",
     "location": "row 5",
-    "quote": "2025-Q4 | afname | 99"
+    "quote": "2025-Q4 | ingenomen | 99"
    }
   ]
  },
@@ -433,22 +433,22 @@
    {
     "document": "afvallogboek.csv",
     "location": "row 2",
-    "quote": "2025-02 | papiersnippers | nee | 14300 | kg | recyclage"
+    "quote": "2025-02 | papiersnippers | nee | 14300 | kg | teruggewonnen"
    },
    {
     "document": "afvallogboek.csv",
     "location": "row 3",
-    "quote": "2025-06 | inktresten | ja | 410 | kg | verbranding"
+    "quote": "2025-06 | inktresten | ja | 410 | kg | verbrand"
    },
    {
     "document": "afvallogboek.csv",
     "location": "row 4",
-    "quote": "2025-09 | restafval | nee | 2750 | kg | verbranding"
+    "quote": "2025-09 | restafval | nee | 2750 | kg | verbrand"
    },
    {
     "document": "afvallogboek.csv",
     "location": "row 5",
-    "quote": "2025-12 | pallets | nee | 1600 | kg | hergebruik"
+    "quote": "2025-12 | pallets | nee | 1600 | kg | opnieuw ingezet"
    }
   ]
  },
@@ -459,22 +459,22 @@
    {
     "document": "afvallogboek.csv",
     "location": "row 2",
-    "quote": "2025-02 | papiersnippers | nee | 14300 | kg | recyclage"
+    "quote": "2025-02 | papiersnippers | nee | 14300 | kg | teruggewonnen"
    },
    {
     "document": "afvallogboek.csv",
     "location": "row 3",
-    "quote": "2025-06 | inktresten | ja | 410 | kg | verbranding"
+    "quote": "2025-06 | inktresten | ja | 410 | kg | verbrand"
    },
    {
     "document": "afvallogboek.csv",
     "location": "row 4",
-    "quote": "2025-09 | restafval | nee | 2750 | kg | verbranding"
+    "quote": "2025-09 | restafval | nee | 2750 | kg | verbrand"
    },
    {
     "document": "afvallogboek.csv",
     "location": "row 5",
-    "quote": "2025-12 | pallets | nee | 1600 | kg | hergebruik"
+    "quote": "2025-12 | pallets | nee | 1600 | kg | opnieuw ingezet"
    }
   ]
  },
@@ -485,22 +485,22 @@
    {
     "document": "afvallogboek.csv",
     "location": "row 2",
-    "quote": "2025-02 | papiersnippers | nee | 14300 | kg | recyclage"
+    "quote": "2025-02 | papiersnippers | nee | 14300 | kg | teruggewonnen"
    },
    {
     "document": "afvallogboek.csv",
     "location": "row 3",
-    "quote": "2025-06 | inktresten | ja | 410 | kg | verbranding"
+    "quote": "2025-06 | inktresten | ja | 410 | kg | verbrand"
    },
    {
     "document": "afvallogboek.csv",
     "location": "row 4",
-    "quote": "2025-09 | restafval | nee | 2750 | kg | verbranding"
+    "quote": "2025-09 | restafval | nee | 2750 | kg | verbrand"
    },
    {
     "document": "afvallogboek.csv",
     "location": "row 5",
-    "quote": "2025-12 | pallets | nee | 1600 | kg | hergebruik"
+    "quote": "2025-12 | pallets | nee | 1600 | kg | opnieuw ingezet"
    }
   ]
  },
@@ -511,22 +511,22 @@
    {
     "document": "afvallogboek.csv",
     "location": "row 2",
-    "quote": "2025-02 | papiersnippers | nee | 14300 | kg | recyclage"
+    "quote": "2025-02 | papiersnippers | nee | 14300 | kg | teruggewonnen"
    },
    {
     "document": "afvallogboek.csv",
     "location": "row 3",
-    "quote": "2025-06 | inktresten | ja | 410 | kg | verbranding"
+    "quote": "2025-06 | inktresten | ja | 410 | kg | verbrand"
    },
    {
     "document": "afvallogboek.csv",
     "location": "row 4",
-    "quote": "2025-09 | restafval | nee | 2750 | kg | verbranding"
+    "quote": "2025-09 | restafval | nee | 2750 | kg | verbrand"
    },
    {
     "document": "afvallogboek.csv",
     "location": "row 5",
-    "quote": "2025-12 | pallets | nee | 1600 | kg | hergebruik"
+    "quote": "2025-12 | pallets | nee | 1600 | kg | opnieuw ingezet"
    }
   ]
  },
@@ -659,13 +659,21 @@
   ]
  },
  "b10.training_hours_avg": {
-  "status": "value",
-  "value": 9.0,
+  "status": "conflict",
+  "conflict_values": [
+   9.0,
+   7.96
+  ],
   "sources": [
    {
     "document": "mensen.xlsx",
     "location": "Welzijn!row 6",
     "quote": "Uren bijscholing | 207"
+   },
+   {
+    "document": "over_ons.pdf",
+    "location": "page 1",
+    "quote": "We sloten het jaar af met een ploeg van 26 mensen."
    },
    {
     "document": "mensen.xlsx",

@@ -697,6 +697,11 @@
     "quote": "Total training hours | 132"
    },
    {
+    "document": "profile.pdf",
+    "location": "page 1",
+    "quote": "Number of employees: 8"
+   },
+   {
     "document": "hr.xlsx",
     "location": "Headcount!row 2",
     "quote": "permanent | female | 4"

@@ -151,7 +151,7 @@
    {
     "document": "how_we_work.pdf",
     "location": "page 1",
-    "quote": "We have sustainability practices in daily operations."
+    "quote": "Day to day, our people work in greener ways."
    }
   ]
  },
@@ -162,7 +162,7 @@
    {
     "document": "how_we_work.pdf",
     "location": "page 1",
-    "quote": "We have written sustainability policies."
+    "quote": "Our rules on sustainability are on paper."
    }
   ]
  },
@@ -173,7 +173,7 @@
    {
     "document": "how_we_work.pdf",
     "location": "page 1",
-    "quote": "The policies are publicly available."
+    "quote": "Anyone can read them on request or online."
    }
   ]
  },
@@ -184,7 +184,7 @@
    {
     "document": "how_we_work.pdf",
     "location": "page 1",
-    "quote": "Future initiatives are being implemented."
+    "quote": "Several next steps are under way."
    }
   ]
  },
@@ -195,7 +195,7 @@
    {
     "document": "how_we_work.pdf",
     "location": "page 1",
-    "quote": "Targets are set to monitor the policies."
+    "quote": "We track progress against set goals."
    }
   ]
  },
@@ -304,22 +304,22 @@
    {
     "document": "gas_log.csv",
     "location": "row 2",
-    "quote": "2025-03 | natural gas | 388000 | kWh"
+    "quote": "2025-03 | mains gas | 388000 | kWh"
    },
    {
     "document": "gas_log.csv",
     "location": "row 3",
-    "quote": "2025-06 | natural gas | 241500 | kWh"
+    "quote": "2025-06 | mains gas | 241500 | kWh"
    },
    {
     "document": "gas_log.csv",
     "location": "row 4",
-    "quote": "2025-09 | natural gas | 262.0 | MWh"
+    "quote": "2025-09 | mains gas | 262.0 | MWh"
    },
    {
     "document": "gas_log.csv",
     "location": "row 5",
-    "quote": "2025-12 | natural gas | 401000 | kWh"
+    "quote": "2025-12 | mains gas | 401000 | kWh"
    }
   ]
  },
@@ -330,22 +330,22 @@
    {
     "document": "gas_log.csv",
     "location": "row 2",
-    "quote": "2025-03 | natural gas | 388000 | kWh"
+    "quote": "2025-03 | mains gas | 388000 | kWh"
    },
    {
     "document": "gas_log.csv",
     "location": "row 3",
-    "quote": "2025-06 | natural gas | 241500 | kWh"
+    "quote": "2025-06 | mains gas | 241500 | kWh"
    },
    {
     "document": "gas_log.csv",
     "location": "row 4",
-    "quote": "2025-09 | natural gas | 262.0 | MWh"
+    "quote": "2025-09 | mains gas | 262.0 | MWh"
    },
    {
     "document": "gas_log.csv",
     "location": "row 5",
-    "quote": "2025-12 | natural gas | 401000 | kWh"
+    "quote": "2025-12 | mains gas | 401000 | kWh"
    }
   ]
  },
@@ -356,22 +356,22 @@
    {
     "document": "gas_log.csv",
     "location": "row 2",
-    "quote": "2025-03 | natural gas | 388000 | kWh"
+    "quote": "2025-03 | mains gas | 388000 | kWh"
    },
    {
     "document": "gas_log.csv",
     "location": "row 3",
-    "quote": "2025-06 | natural gas | 241500 | kWh"
+    "quote": "2025-06 | mains gas | 241500 | kWh"
    },
    {
     "document": "gas_log.csv",
     "location": "row 4",
-    "quote": "2025-09 | natural gas | 262.0 | MWh"
+    "quote": "2025-09 | mains gas | 262.0 | MWh"
    },
    {
     "document": "gas_log.csv",
     "location": "row 5",
-    "quote": "2025-12 | natural gas | 401000 | kWh"
+    "quote": "2025-12 | mains gas | 401000 | kWh"
    }
   ]
  },
@@ -402,22 +402,22 @@
    {
     "document": "gas_log.csv",
     "location": "row 2",
-    "quote": "2025-03 | natural gas | 388000 | kWh"
+    "quote": "2025-03 | mains gas | 388000 | kWh"
    },
    {
     "document": "gas_log.csv",
     "location": "row 3",
-    "quote": "2025-06 | natural gas | 241500 | kWh"
+    "quote": "2025-06 | mains gas | 241500 | kWh"
    },
    {
     "document": "gas_log.csv",
     "location": "row 4",
-    "quote": "2025-09 | natural gas | 262.0 | MWh"
+    "quote": "2025-09 | mains gas | 262.0 | MWh"
    },
    {
     "document": "gas_log.csv",
     "location": "row 5",
-    "quote": "2025-12 | natural gas | 401000 | kWh"
+    "quote": "2025-12 | mains gas | 401000 | kWh"
    }
   ]
  },
@@ -428,22 +428,22 @@
    {
     "document": "water_log.csv",
     "location": "row 2",
-    "quote": "2025-Q1 | withdrawal | 640"
+    "quote": "2025-Q1 | taken in | 640"
    },
    {
     "document": "water_log.csv",
     "location": "row 3",
-    "quote": "2025-Q2 | withdrawal | 710"
+    "quote": "2025-Q2 | taken in | 710"
    },
    {
     "document": "water_log.csv",
     "location": "row 4",
-    "quote": "2025-Q3 | withdrawal | 695"
+    "quote": "2025-Q3 | taken in | 695"
    },
    {
     "document": "water_log.csv",
     "location": "row 5",
-    "quote": "2025-Q4 | withdrawal | 655"
+    "quote": "2025-Q4 | taken in | 655"
    }
   ]
  },
@@ -460,7 +460,7 @@
    {
     "document": "how_we_work.pdf",
     "location": "page 1",
-    "quote": "We apply circular economy principles."
+    "quote": "Reusing and looping materials is part of how we work."
    }
   ]
  },
@@ -471,22 +471,22 @@
    {
     "document": "waste_log.csv",
     "location": "row 2",
-    "quote": "2025-02 | metal offcuts | no | 38400 | kg | recycling"
+    "quote": "2025-02 | metal offcuts | no | 38400 | kg | recovered"
    },
    {
     "document": "waste_log.csv",
     "location": "row 3",
-    "quote": "2025-05 | cutting fluids | yes | 2150 | kg | landfill"
+    "quote": "2025-05 | cutting fluids | yes | 2150 | kg | buried"
    },
    {
     "document": "waste_log.csv",
     "location": "row 4",
-    "quote": "2025-08 | mixed waste | no | 6900 | kg | incineration"
+    "quote": "2025-08 | mixed waste | no | 6900 | kg | burnt"
    },
    {
     "document": "waste_log.csv",
     "location": "row 5",
-    "quote": "2025-11 | metal offcuts | no | 41250 | kg | recycling"
+    "quote": "2025-11 | metal offcuts | no | 41250 | kg | recovered"
    }
   ]
  },
@@ -497,22 +497,22 @@
    {
     "document": "waste_log.csv",
     "location": "row 2",
-    "quote": "2025-02 | metal offcuts | no | 38400 | kg | recycling"
+    "quote": "2025-02 | metal offcuts | no | 38400 | kg | recovered"
    },
    {
     "document": "waste_log.csv",
     "location": "row 3",
-    "quote": "2025-05 | cutting fluids | yes | 2150 | kg | landfill"
+    "quote": "2025-05 | cutting fluids | yes | 2150 | kg | buried"
    },
    {
     "document": "waste_log.csv",
     "location": "row 4",
-    "quote": "2025-08 | mixed waste | no | 6900 | kg | incineration"
+    "quote": "2025-08 | mixed waste | no | 6900 | kg | burnt"
    },
    {
     "document": "waste_log.csv",
     "location": "row 5",
-    "quote": "2025-11 | metal offcuts | no | 41250 | kg | recycling"
+    "quote": "2025-11 | metal offcuts | no | 41250 | kg | recovered"
    }
   ]
  },
@@ -523,22 +523,22 @@
    {
     "document": "waste_log.csv",
     "location": "row 2",
-    "quote": "2025-02 | metal offcuts | no | 38400 | kg | recycling"
+    "quote": "2025-02 | metal offcuts | no | 38400 | kg | recovered"
    },
    {
     "document": "waste_log.csv",
     "location": "row 3",
-    "quote": "2025-05 | cutting fluids | yes | 2150 | kg | landfill"
+    "quote": "2025-05 | cutting fluids | yes | 2150 | kg | buried"
    },
    {
     "document": "waste_log.csv",
     "location": "row 4",
-    "quote": "2025-08 | mixed waste | no | 6900 | kg | incineration"
+    "quote": "2025-08 | mixed waste | no | 6900 | kg | burnt"
    },
    {
     "document": "waste_log.csv",
     "location": "row 5",
-    "quote": "2025-11 | metal offcuts | no | 41250 | kg | recycling"
+    "quote": "2025-11 | metal offcuts | no | 41250 | kg | recovered"
    }
   ]
  },
@@ -549,22 +549,22 @@
    {
     "document": "waste_log.csv",
     "location": "row 2",
-    "quote": "2025-02 | metal offcuts | no | 38400 | kg | recycling"
+    "quote": "2025-02 | metal offcuts | no | 38400 | kg | recovered"
    },
    {
     "document": "waste_log.csv",
     "location": "row 3",
-    "quote": "2025-05 | cutting fluids | yes | 2150 | kg | landfill"
+    "quote": "2025-05 | cutting fluids | yes | 2150 | kg | buried"
    },
    {
     "document": "waste_log.csv",
     "location": "row 4",
-    "quote": "2025-08 | mixed waste | no | 6900 | kg | incineration"
+    "quote": "2025-08 | mixed waste | no | 6900 | kg | burnt"
    },
    {
     "document": "waste_log.csv",
     "location": "row 5",
-    "quote": "2025-11 | metal offcuts | no | 41250 | kg | recycling"
+    "quote": "2025-11 | metal offcuts | no | 41250 | kg | recovered"
    }
   ]
  },
@@ -575,7 +575,7 @@
    {
     "document": "how_we_work.pdf",
     "location": "page 1",
-    "quote": "Annual material mass-flow: 2,260 t"
+    "quote": "Over the year about 2,260 t of materials passed through our workshop."
    }
   ]
  },
@@ -707,6 +707,11 @@
     "document": "people.xlsx",
     "location": "Wellbeing!row 5",
     "quote": "Hours spent learning | 1190"
+   },
+   {
+    "document": "about.pdf",
+    "location": "page 1",
+    "quote": "We closed the year with a team of 70 people."
    },
    {
     "document": "people.xlsx",

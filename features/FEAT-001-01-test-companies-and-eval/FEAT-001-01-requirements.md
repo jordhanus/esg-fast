@@ -2,7 +2,7 @@
 id: FEAT-001-01
 type: feature
 title: "Test companies and evaluation"
-status: Approved
+status: Review
 parent: EPIC-001
 risk_class: low   # inherited
 owner: "jordhanus"

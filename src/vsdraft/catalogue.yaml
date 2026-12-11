@@ -1,5 +1,11 @@
 # Basic Module datapoints. `paragraph` refers to Annex I of Delegated Regulation (EU) 2026/1560.
 # The standard names no unit for water; m3 is this repository's choice.
+# Deliberately left out of the listed disclosures:
+#   27(a)  the statement of compliance, written by the company
+#   27(b)  the list of omitted disclosures, a choice of the company
+#   27(e)(vi)  location of significant assets (only the country is covered)
+#   29(b)  separate environmental, social or governance policies
+#   38     the description of how circular principles are applied (only whether)
 - {id: b1.reporting_option, disclosure: B1, paragraph: 27, label: "Reporting option (A: basic only, B: basic and comprehensive)", type: text}
 - {id: b1.reporting_basis, disclosure: B1, paragraph: 27, label: "Individual or consolidated basis", type: text}
 - {id: b1.subsidiaries, disclosure: B1, paragraph: 27, label: "Subsidiaries covered, with registered address", type: text, condition: "consolidated report"}

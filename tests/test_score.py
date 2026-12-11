@@ -9,9 +9,15 @@ from vsdraft.predictions import Evidence, Prediction
 from vsdraft.reader import read_documents
 from vsdraft.score import score, summarise
 
-DOCS = {"a.pdf": {"page 1": "Turnover: 1000\nTurnover again: 900"}}
+DOCS = {
+    "a.pdf": {"page 1": "Turnover: 1000\nTurnover again: 900\nUnrelated line here"},
+    "b.pdf": {"page 1": "Turnover: 900 according to us"},
+}
 HERE = {"document": "a.pdf", "location": "page 1", "quote": "Turnover: 1000"}
 THERE = {"document": "a.pdf", "location": "page 1", "quote": "Turnover again: 900"}
+ELSEWHERE = {"document": "b.pdf", "location": "page 1", "quote": "Turnover: 900 according to us"}
+UNRELATED = {"document": "a.pdf", "location": "page 1", "quote": "Unrelated line here"}
+CRUMB = {"document": "a.pdf", "location": "page 1", "quote": "r"}
 FAKE = {"document": "a.pdf", "location": "page 2", "quote": "Turnover: 1000"}
 
 
@@ -40,6 +46,13 @@ def test_value_without_complete_evidence_is_rejected():
         ("value", value("b1.turnover", 1000, unit="kEUR"), "wrong"),
         ("value", value("b1.turnover", "1000"), "wrong"),
         ("value", value("b1.turnover", 1000, evidence=FAKE), "unsupported"),
+        ("value", value("b1.turnover", 1000, evidence=UNRELATED), "unsupported"),
+        ("value", value("b1.turnover", 1000, evidence=CRUMB), "unsupported"),
+        (
+            "conflict",
+            Prediction(datapoint="b1.turnover", status="conflict", evidence=[HERE, THERE]),
+            "unsupported",
+        ),
         ("value", None, "missed"),
         ("gap", None, "correct_absent"),
         ("gap", value("b1.turnover", 1000), "invented"),
@@ -49,7 +62,7 @@ def test_value_without_complete_evidence_is_rejected():
         ("conflict", value("b1.turnover", 1000), "wrong"),
         (
             "conflict",
-            Prediction(datapoint="b1.turnover", status="conflict", evidence=[HERE, THERE]),
+            Prediction(datapoint="b1.turnover", status="conflict", evidence=[HERE, ELSEWHERE]),
             "correct",
         ),
         (
@@ -60,16 +73,22 @@ def test_value_without_complete_evidence_is_rejected():
     ],
 )
 def test_every_outcome(expected, predicted, outcome):
-    answer = Answer(status=expected, value=1000 if expected == "value" else None)
+    sources = {"value": [HERE], "conflict": [HERE, ELSEWHERE]}.get(expected, [])
+    answer = Answer(status=expected, value=1000 if expected == "value" else None, sources=sources)
     predictions = [predicted] if predicted else []
     [result] = score({"b1.turnover": answer}, predictions, DOCS)
     assert result.outcome == outcome
 
 
+def test_a_conflict_cannot_cite_the_same_line_twice():
+    with pytest.raises(ValidationError):
+        Prediction(datapoint="b1.turnover", status="conflict", evidence=[HERE, HERE])
+
+
 def test_text_and_boolean_matching():
     answers = {
-        "b1.country": Answer(status="value", value="België", accepted=["Belgium"]),
-        "b2.targets": Answer(status="value", value=False),
+        "b1.country": Answer(status="value", value="België", accepted=["Belgium"], sources=[HERE]),
+        "b2.targets": Answer(status="value", value=False, sources=[HERE]),
     }
     results = score(
         answers,
@@ -89,7 +108,7 @@ def test_unknown_or_repeated_datapoint_is_rejected():
 
 def test_summary_counts_and_traps():
     answers = {
-        "b1.turnover": Answer(status="value", value=1000),
+        "b1.turnover": Answer(status="value", value=1000, sources=[HERE]),
         "b1.nace_code": Answer(status="gap"),
     }
     traps = [Trap(type="missing", datapoint="b1.nace_code")]

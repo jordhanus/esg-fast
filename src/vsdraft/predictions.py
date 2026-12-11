@@ -35,7 +35,8 @@ class Prediction(BaseModel):
     def backed_by_evidence(self):
         if self.status == "value" and (self.value is None or not self.evidence):
             raise ValueError(f"{self.datapoint}: a value needs a value and evidence")
-        if self.status == "conflict" and len(self.evidence) < 2:
+        distinct = {(e.document, e.location, e.quote) for e in self.evidence}
+        if self.status == "conflict" and len(distinct) < 2:
             raise ValueError(f"{self.datapoint}: a conflict needs evidence for both sides")
         if self.status != "value" and self.value is not None:
             raise ValueError(f"{self.datapoint}: only status 'value' carries a value")

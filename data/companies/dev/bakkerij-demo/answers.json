@@ -806,13 +806,21 @@
   ]
  },
  "b10.training_hours_avg": {
-  "status": "value",
-  "value": 14.52,
+  "status": "conflict",
+  "conflict_values": [
+   14.52,
+   12.98
+  ],
   "sources": [
    {
     "document": "hr_overzicht.xlsx",
     "location": "Opleiding en veiligheid!row 6",
     "quote": "Totaal opleidingsuren | 610"
+   },
+   {
+    "document": "kerngegevens.pdf",
+    "location": "page 1",
+    "quote": "Personeelsleden op 31 december .......... 47"
    },
    {
     "document": "hr_overzicht.xlsx",
