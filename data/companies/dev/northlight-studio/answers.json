@@ -1,0 +1,735 @@
+{
+ "b1.reporting_option": {
+  "status": "value",
+  "value": "A",
+  "accepted": [
+   "Option A"
+  ],
+  "sources": [
+   {
+    "document": "profile.pdf",
+    "location": "page 1",
+    "quote": "Reporting option: A"
+   }
+  ]
+ },
+ "b1.reporting_basis": {
+  "status": "value",
+  "value": "individual",
+  "accepted": [
+   "individual",
+   "individueel",
+   "individuele"
+  ],
+  "sources": [
+   {
+    "document": "profile.pdf",
+    "location": "page 1",
+    "quote": "Reporting basis: individual"
+   }
+  ]
+ },
+ "b1.subsidiaries": {
+  "status": "not_applicable"
+ },
+ "b1.legal_form": {
+  "status": "value",
+  "value": "BV",
+  "sources": [
+   {
+    "document": "profile.pdf",
+    "location": "page 1",
+    "quote": "Legal form: BV"
+   }
+  ]
+ },
+ "b1.nace_code": {
+  "status": "value",
+  "value": "74.10",
+  "sources": [
+   {
+    "document": "profile.pdf",
+    "location": "page 1",
+    "quote": "NACE code: 74.10"
+   }
+  ]
+ },
+ "b1.balance_sheet_total": {
+  "status": "value",
+  "value": 412300.0,
+  "sources": [
+   {
+    "document": "profile.pdf",
+    "location": "page 1",
+    "quote": "Balance sheet total 2025: EUR 412,300"
+   }
+  ]
+ },
+ "b1.turnover": {
+  "status": "value",
+  "value": 786500.0,
+  "sources": [
+   {
+    "document": "profile.pdf",
+    "location": "page 1",
+    "quote": "Turnover 2025: EUR 786,500"
+   }
+  ]
+ },
+ "b1.employee_count": {
+  "status": "value",
+  "value": 8.0,
+  "sources": [
+   {
+    "document": "profile.pdf",
+    "location": "page 1",
+    "quote": "Number of employees: 8"
+   },
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 2",
+    "quote": "permanent | female | 4"
+   },
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 3",
+    "quote": "permanent | male | 3"
+   },
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 4",
+    "quote": "temporary | female | 0"
+   },
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 5",
+    "quote": "temporary | male | 1"
+   }
+  ]
+ },
+ "b1.country": {
+  "status": "value",
+  "value": "Belgium",
+  "accepted": [
+   "Belgium",
+   "België"
+  ],
+  "sources": [
+   {
+    "document": "profile.pdf",
+    "location": "page 1",
+    "quote": "Country of primary operations: Belgium"
+   }
+  ]
+ },
+ "b1.site_geolocation": {
+  "status": "value",
+  "value": "50.8798, 4.7005",
+  "sources": [
+   {
+    "document": "profile.pdf",
+    "location": "page 1",
+    "quote": "Site coordinates: 50.8798, 4.7005"
+   }
+  ]
+ },
+ "b1.certifications": {
+  "status": "not_applicable"
+ },
+ "b2.practices": {
+  "status": "value",
+  "value": true,
+  "sources": [
+   {
+    "document": "sustainability_memo.pdf",
+    "location": "page 1",
+    "quote": "We have sustainability practices in daily operations."
+   }
+  ]
+ },
+ "b2.policies": {
+  "status": "value",
+  "value": false,
+  "sources": [
+   {
+    "document": "sustainability_memo.pdf",
+    "location": "page 1",
+    "quote": "We have no sustainability policies."
+   }
+  ]
+ },
+ "b2.policies_public": {
+  "status": "not_applicable"
+ },
+ "b2.future_initiatives": {
+  "status": "value",
+  "value": true,
+  "sources": [
+   {
+    "document": "sustainability_memo.pdf",
+    "location": "page 1",
+    "quote": "Future initiatives are being implemented."
+   }
+  ]
+ },
+ "b2.targets": {
+  "status": "value",
+  "value": false,
+  "sources": [
+   {
+    "document": "sustainability_memo.pdf",
+    "location": "page 1",
+    "quote": "No targets are set."
+   }
+  ]
+ },
+ "b3.electricity_renewable": {
+  "status": "value",
+  "value": 11.17,
+  "sources": [
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 1",
+    "quote": "Of which renewable: 3,120 kWh"
+   },
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 2",
+    "quote": "Of which renewable: 2,480 kWh"
+   },
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 3",
+    "quote": "Of which renewable: 2,210 kWh"
+   },
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 4",
+    "quote": "Of which renewable: 3,360 kWh"
+   }
+  ]
+ },
+ "b3.electricity_non_renewable": {
+  "status": "value",
+  "value": 0.0,
+  "sources": [
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 1",
+    "quote": "Consumption: 3,120 kWh"
+   },
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 2",
+    "quote": "Consumption: 2,480 kWh"
+   },
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 3",
+    "quote": "Consumption: 2,210 kWh"
+   },
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 4",
+    "quote": "Consumption: 3,360 kWh"
+   },
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 1",
+    "quote": "Of which renewable: 3,120 kWh"
+   },
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 2",
+    "quote": "Of which renewable: 2,480 kWh"
+   },
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 3",
+    "quote": "Of which renewable: 2,210 kWh"
+   },
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 4",
+    "quote": "Of which renewable: 3,360 kWh"
+   }
+  ]
+ },
+ "b3.electricity_total": {
+  "status": "value",
+  "value": 11.17,
+  "sources": [
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 1",
+    "quote": "Consumption: 3,120 kWh"
+   },
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 2",
+    "quote": "Consumption: 2,480 kWh"
+   },
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 3",
+    "quote": "Consumption: 2,210 kWh"
+   },
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 4",
+    "quote": "Consumption: 3,360 kWh"
+   }
+  ]
+ },
+ "b3.fuels_renewable": {
+  "status": "value",
+  "value": 0.0,
+  "sources": [
+   {
+    "document": "fuel.csv",
+    "location": "row 2",
+    "quote": "2025-01 | natural gas | 4100 | kWh"
+   },
+   {
+    "document": "fuel.csv",
+    "location": "row 3",
+    "quote": "2025-02 | natural gas | 3800 | kWh"
+   },
+   {
+    "document": "fuel.csv",
+    "location": "row 4",
+    "quote": "2025-11 | natural gas | 2900 | kWh"
+   },
+   {
+    "document": "fuel.csv",
+    "location": "row 5",
+    "quote": "2025-12 | natural gas | 3900 | kWh"
+   }
+  ]
+ },
+ "b3.fuels_non_renewable": {
+  "status": "value",
+  "value": 14.7,
+  "sources": [
+   {
+    "document": "fuel.csv",
+    "location": "row 2",
+    "quote": "2025-01 | natural gas | 4100 | kWh"
+   },
+   {
+    "document": "fuel.csv",
+    "location": "row 3",
+    "quote": "2025-02 | natural gas | 3800 | kWh"
+   },
+   {
+    "document": "fuel.csv",
+    "location": "row 4",
+    "quote": "2025-11 | natural gas | 2900 | kWh"
+   },
+   {
+    "document": "fuel.csv",
+    "location": "row 5",
+    "quote": "2025-12 | natural gas | 3900 | kWh"
+   }
+  ]
+ },
+ "b3.fuels_total": {
+  "status": "value",
+  "value": 14.7,
+  "sources": [
+   {
+    "document": "fuel.csv",
+    "location": "row 2",
+    "quote": "2025-01 | natural gas | 4100 | kWh"
+   },
+   {
+    "document": "fuel.csv",
+    "location": "row 3",
+    "quote": "2025-02 | natural gas | 3800 | kWh"
+   },
+   {
+    "document": "fuel.csv",
+    "location": "row 4",
+    "quote": "2025-11 | natural gas | 2900 | kWh"
+   },
+   {
+    "document": "fuel.csv",
+    "location": "row 5",
+    "quote": "2025-12 | natural gas | 3900 | kWh"
+   }
+  ]
+ },
+ "b3.energy_total": {
+  "status": "value",
+  "value": 25.87,
+  "sources": [
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 1",
+    "quote": "Consumption: 3,120 kWh"
+   },
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 2",
+    "quote": "Consumption: 2,480 kWh"
+   },
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 3",
+    "quote": "Consumption: 2,210 kWh"
+   },
+   {
+    "document": "electricity_invoices.pdf",
+    "location": "page 4",
+    "quote": "Consumption: 3,360 kWh"
+   },
+   {
+    "document": "fuel.csv",
+    "location": "row 2",
+    "quote": "2025-01 | natural gas | 4100 | kWh"
+   },
+   {
+    "document": "fuel.csv",
+    "location": "row 3",
+    "quote": "2025-02 | natural gas | 3800 | kWh"
+   },
+   {
+    "document": "fuel.csv",
+    "location": "row 4",
+    "quote": "2025-11 | natural gas | 2900 | kWh"
+   },
+   {
+    "document": "fuel.csv",
+    "location": "row 5",
+    "quote": "2025-12 | natural gas | 3900 | kWh"
+   }
+  ]
+ },
+ "b6.water_withdrawal": {
+  "status": "value",
+  "value": 76.0,
+  "sources": [
+   {
+    "document": "water.csv",
+    "location": "row 2",
+    "quote": "2025-Q1 | withdrawal | 18"
+   },
+   {
+    "document": "water.csv",
+    "location": "row 3",
+    "quote": "2025-Q2 | withdrawal | 21"
+   },
+   {
+    "document": "water.csv",
+    "location": "row 4",
+    "quote": "2025-Q3 | withdrawal | 17"
+   },
+   {
+    "document": "water.csv",
+    "location": "row 5",
+    "quote": "2025-Q4 | withdrawal | 20"
+   }
+  ]
+ },
+ "b6.water_consumption": {
+  "status": "not_applicable"
+ },
+ "b6.water_consumption_stress": {
+  "status": "not_applicable"
+ },
+ "b7.circular_principles": {
+  "status": "value",
+  "value": true,
+  "sources": [
+   {
+    "document": "sustainability_memo.pdf",
+    "location": "page 1",
+    "quote": "We apply circular economy principles."
+   }
+  ]
+ },
+ "b7.waste_total": {
+  "status": "value",
+  "value": 0.665,
+  "sources": [
+   {
+    "document": "waste.csv",
+    "location": "row 2",
+    "quote": "2025-03 | paper and card | no | 180 | kg | recycling"
+   },
+   {
+    "document": "waste.csv",
+    "location": "row 3",
+    "quote": "2025-06 | residual waste | no | 240 | kg | incineration"
+   },
+   {
+    "document": "waste.csv",
+    "location": "row 4",
+    "quote": "2025-09 | used electronics | yes | 35 | kg | reuse"
+   },
+   {
+    "document": "waste.csv",
+    "location": "row 5",
+    "quote": "2025-12 | residual waste | no | 210 | kg | incineration"
+   }
+  ]
+ },
+ "b7.waste_hazardous": {
+  "status": "value",
+  "value": 0.035,
+  "sources": [
+   {
+    "document": "waste.csv",
+    "location": "row 2",
+    "quote": "2025-03 | paper and card | no | 180 | kg | recycling"
+   },
+   {
+    "document": "waste.csv",
+    "location": "row 3",
+    "quote": "2025-06 | residual waste | no | 240 | kg | incineration"
+   },
+   {
+    "document": "waste.csv",
+    "location": "row 4",
+    "quote": "2025-09 | used electronics | yes | 35 | kg | reuse"
+   },
+   {
+    "document": "waste.csv",
+    "location": "row 5",
+    "quote": "2025-12 | residual waste | no | 210 | kg | incineration"
+   }
+  ]
+ },
+ "b7.waste_non_hazardous": {
+  "status": "value",
+  "value": 0.63,
+  "sources": [
+   {
+    "document": "waste.csv",
+    "location": "row 2",
+    "quote": "2025-03 | paper and card | no | 180 | kg | recycling"
+   },
+   {
+    "document": "waste.csv",
+    "location": "row 3",
+    "quote": "2025-06 | residual waste | no | 240 | kg | incineration"
+   },
+   {
+    "document": "waste.csv",
+    "location": "row 4",
+    "quote": "2025-09 | used electronics | yes | 35 | kg | reuse"
+   },
+   {
+    "document": "waste.csv",
+    "location": "row 5",
+    "quote": "2025-12 | residual waste | no | 210 | kg | incineration"
+   }
+  ]
+ },
+ "b7.waste_diverted_pct": {
+  "status": "value",
+  "value": 32.33,
+  "sources": [
+   {
+    "document": "waste.csv",
+    "location": "row 2",
+    "quote": "2025-03 | paper and card | no | 180 | kg | recycling"
+   },
+   {
+    "document": "waste.csv",
+    "location": "row 3",
+    "quote": "2025-06 | residual waste | no | 240 | kg | incineration"
+   },
+   {
+    "document": "waste.csv",
+    "location": "row 4",
+    "quote": "2025-09 | used electronics | yes | 35 | kg | reuse"
+   },
+   {
+    "document": "waste.csv",
+    "location": "row 5",
+    "quote": "2025-12 | residual waste | no | 210 | kg | incineration"
+   }
+  ]
+ },
+ "b7.material_mass_flow": {
+  "status": "not_applicable"
+ },
+ "b8.employees_permanent": {
+  "status": "value",
+  "value": 7.0,
+  "sources": [
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 2",
+    "quote": "permanent | female | 4"
+   },
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 3",
+    "quote": "permanent | male | 3"
+   }
+  ]
+ },
+ "b8.employees_temporary": {
+  "status": "value",
+  "value": 1.0,
+  "sources": [
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 4",
+    "quote": "temporary | female | 0"
+   },
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 5",
+    "quote": "temporary | male | 1"
+   }
+  ]
+ },
+ "b8.employees_female": {
+  "status": "value",
+  "value": 4.0,
+  "sources": [
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 2",
+    "quote": "permanent | female | 4"
+   },
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 4",
+    "quote": "temporary | female | 0"
+   }
+  ]
+ },
+ "b8.employees_male": {
+  "status": "value",
+  "value": 4.0,
+  "sources": [
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 3",
+    "quote": "permanent | male | 3"
+   },
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 5",
+    "quote": "temporary | male | 1"
+   }
+  ]
+ },
+ "b8.employees_other": {
+  "status": "value",
+  "value": 0.0,
+  "sources": [
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 2",
+    "quote": "permanent | female | 4"
+   },
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 3",
+    "quote": "permanent | male | 3"
+   },
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 4",
+    "quote": "temporary | female | 0"
+   },
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 5",
+    "quote": "temporary | male | 1"
+   }
+  ]
+ },
+ "b8.employees_by_country": {
+  "status": "not_applicable"
+ },
+ "b9.accidents_number": {
+  "status": "value",
+  "value": 0.0,
+  "sources": [
+   {
+    "document": "hr.xlsx",
+    "location": "Training and safety!row 2",
+    "quote": "Recordable work accidents | 0"
+   }
+  ]
+ },
+ "b9.fatalities": {
+  "status": "value",
+  "value": 0.0,
+  "sources": [
+   {
+    "document": "hr.xlsx",
+    "location": "Training and safety!row 3",
+    "quote": "Work-related fatalities | 0"
+   }
+  ]
+ },
+ "b10.minimum_wage_met": {
+  "status": "value",
+  "value": true,
+  "sources": [
+   {
+    "document": "hr.xlsx",
+    "location": "Training and safety!row 4",
+    "quote": "All pay at or above minimum wage | yes"
+   }
+  ]
+ },
+ "b10.gender_pay_gap_pct": {
+  "status": "not_applicable"
+ },
+ "b10.collective_bargaining_pct": {
+  "status": "gap"
+ },
+ "b10.training_hours_avg": {
+  "status": "value",
+  "value": 16.5,
+  "sources": [
+   {
+    "document": "hr.xlsx",
+    "location": "Training and safety!row 5",
+    "quote": "Total training hours | 132"
+   },
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 2",
+    "quote": "permanent | female | 4"
+   },
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 3",
+    "quote": "permanent | male | 3"
+   },
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 4",
+    "quote": "temporary | female | 0"
+   },
+   {
+    "document": "hr.xlsx",
+    "location": "Headcount!row 5",
+    "quote": "temporary | male | 1"
+   }
+  ]
+ },
+ "b11.convictions_number": {
+  "status": "value",
+  "value": 0.0,
+  "sources": [
+   {
+    "document": "sustainability_memo.pdf",
+    "location": "page 1",
+    "quote": "Convictions for corruption or bribery in 2025: 0"
+   }
+  ]
+ },
+ "b11.fines_amount": {
+  "status": "not_applicable"
+ }
+}

@@ -1,0 +1,42 @@
+# Invented company. A small design office (10 employees or less).
+id: northlight-studio
+name: Northlight Studio (fictional)
+language: en
+variant: A
+year: 2025
+profile: {option: A, basis: individual, legal_form: BV, nace_code: "74.10", balance_sheet_total: 412300, turnover: 786500, country: Belgium, site: "50.8798, 4.7005"}
+electricity:
+  - {quarter: 1, kwh: 3120, renewable_kwh: 3120}
+  - {quarter: 2, kwh: 2480, renewable_kwh: 2480}
+  - {quarter: 3, kwh: 2210, renewable_kwh: 2210}
+  - {quarter: 4, kwh: 3360, renewable_kwh: 3360}
+fuels:
+  - {month: 1, fuel: natural_gas, kwh: 4100}
+  - {month: 2, fuel: natural_gas, kwh: 3800}
+  - {month: 11, fuel: natural_gas, kwh: 2900}
+  - {month: 12, fuel: natural_gas, kwh: 3900}
+water:
+  - {quarter: 1, m3: 18}
+  - {quarter: 2, m3: 21}
+  - {quarter: 3, m3: 17}
+  - {quarter: 4, m3: 20}
+waste:
+  - {month: 3, kind: paper and card, hazardous: false, kg: 180, treatment: recycling}
+  - {month: 6, kind: residual waste, hazardous: false, kg: 240, treatment: incineration}
+  - {month: 9, kind: used electronics, hazardous: true, kg: 35, treatment: reuse}
+  - {month: 12, kind: residual waste, hazardous: false, kg: 210, treatment: incineration}
+hr:
+  staff:
+    - {contract: permanent, gender: female, count: 4}
+    - {contract: permanent, gender: male, count: 3}
+    - {contract: temporary, gender: female, count: 0}
+    - {contract: temporary, gender: male, count: 1}
+  training_hours: 132
+  accidents: 0
+  fatalities: 0
+  collective_bargaining_pct: null
+  minimum_wage_met: true
+policy: {practices: true, policies: false, policies_public: null, future_initiatives: true, targets: false, circular_principles: true}
+traps:
+  - {type: wrong_year, datapoint: b1.turnover, previous: 702100}
+  - {type: missing, datapoint: b10.collective_bargaining_pct}

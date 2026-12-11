@@ -1,0 +1,698 @@
+{
+ "b1.reporting_option": {
+  "status": "value",
+  "value": "A",
+  "accepted": [
+   "Option A"
+  ],
+  "sources": [
+   {
+    "document": "profiel.pdf",
+    "location": "page 1",
+    "quote": "Rapporteringsoptie: A"
+   }
+  ]
+ },
+ "b1.reporting_basis": {
+  "status": "value",
+  "value": "individueel",
+  "accepted": [
+   "individual",
+   "individueel",
+   "individuele"
+  ],
+  "sources": [
+   {
+    "document": "profiel.pdf",
+    "location": "page 1",
+    "quote": "Rapporteringsbasis: individueel"
+   }
+  ]
+ },
+ "b1.subsidiaries": {
+  "status": "not_applicable"
+ },
+ "b1.legal_form": {
+  "status": "value",
+  "value": "BV",
+  "sources": [
+   {
+    "document": "profiel.pdf",
+    "location": "page 1",
+    "quote": "Rechtsvorm: BV"
+   }
+  ]
+ },
+ "b1.nace_code": {
+  "status": "value",
+  "value": "81.30",
+  "sources": [
+   {
+    "document": "profiel.pdf",
+    "location": "page 1",
+    "quote": "NACE-code: 81.30"
+   }
+  ]
+ },
+ "b1.balance_sheet_total": {
+  "status": "value",
+  "value": 940500.0,
+  "sources": [
+   {
+    "document": "profiel.pdf",
+    "location": "page 1",
+    "quote": "Balanstotaal 2025: EUR 940.500"
+   }
+  ]
+ },
+ "b1.turnover": {
+  "status": "value",
+  "value": 1875300.0,
+  "sources": [
+   {
+    "document": "profiel.pdf",
+    "location": "page 1",
+    "quote": "Omzet 2025: EUR 1.875.300"
+   }
+  ]
+ },
+ "b1.employee_count": {
+  "status": "value",
+  "value": 22.0,
+  "sources": [
+   {
+    "document": "profiel.pdf",
+    "location": "page 1",
+    "quote": "Aantal werknemers: 22"
+   },
+   {
+    "document": "personeel.xlsx",
+    "location": "Personeel!row 2",
+    "quote": "vast | vrouw | 5"
+   },
+   {
+    "document": "personeel.xlsx",
+    "location": "Personeel!row 3",
+    "quote": "vast | man | 14"
+   },
+   {
+    "document": "personeel.xlsx",
+    "location": "Personeel!row 4",
+    "quote": "tijdelijk | man | 3"
+   }
+  ]
+ },
+ "b1.country": {
+  "status": "value",
+  "value": "België",
+  "accepted": [
+   "Belgium",
+   "België"
+  ],
+  "sources": [
+   {
+    "document": "profiel.pdf",
+    "location": "page 1",
+    "quote": "Land van de voornaamste activiteiten: België"
+   }
+  ]
+ },
+ "b1.site_geolocation": {
+  "status": "value",
+  "value": "50.9307, 5.3325",
+  "sources": [
+   {
+    "document": "profiel.pdf",
+    "location": "page 1",
+    "quote": "Coördinaten site: 50.9307, 5.3325"
+   }
+  ]
+ },
+ "b1.certifications": {
+  "status": "not_applicable"
+ },
+ "b2.practices": {
+  "status": "value",
+  "value": true,
+  "sources": [
+   {
+    "document": "duurzaamheidsnota.pdf",
+    "location": "page 1",
+    "quote": "Wij passen duurzame praktijken toe in de dagelijkse werking."
+   }
+  ]
+ },
+ "b2.policies": {
+  "status": "value",
+  "value": true,
+  "sources": [
+   {
+    "document": "duurzaamheidsnota.pdf",
+    "location": "page 1",
+    "quote": "Wij hebben een geschreven duurzaamheidsbeleid."
+   }
+  ]
+ },
+ "b2.policies_public": {
+  "status": "value",
+  "value": false,
+  "sources": [
+   {
+    "document": "duurzaamheidsnota.pdf",
+    "location": "page 1",
+    "quote": "Het beleid is niet publiek beschikbaar."
+   }
+  ]
+ },
+ "b2.future_initiatives": {
+  "status": "value",
+  "value": false,
+  "sources": [
+   {
+    "document": "duurzaamheidsnota.pdf",
+    "location": "page 1",
+    "quote": "Er zijn geen toekomstige initiatieven gepland."
+   }
+  ]
+ },
+ "b2.targets": {
+  "status": "value",
+  "value": false,
+  "sources": [
+   {
+    "document": "duurzaamheidsnota.pdf",
+    "location": "page 1",
+    "quote": "Er zijn geen doelstellingen."
+   }
+  ]
+ },
+ "b3.electricity_renewable": {
+  "status": "value",
+  "value": 0.0,
+  "sources": [
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 1",
+    "quote": "Waarvan hernieuwbaar: 0 kWh"
+   },
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 2",
+    "quote": "Waarvan hernieuwbaar: 0 kWh"
+   },
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 3",
+    "quote": "Waarvan hernieuwbaar: 0 kWh"
+   },
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 4",
+    "quote": "Waarvan hernieuwbaar: 0 kWh"
+   }
+  ]
+ },
+ "b3.electricity_non_renewable": {
+  "status": "value",
+  "value": 33.15,
+  "sources": [
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 1",
+    "quote": "Verbruik: 8.900 kWh"
+   },
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 2",
+    "quote": "Verbruik: 7.600 kWh"
+   },
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 3",
+    "quote": "Verbruik: 7.250 kWh"
+   },
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 4",
+    "quote": "Verbruik: 9.400 kWh"
+   },
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 1",
+    "quote": "Waarvan hernieuwbaar: 0 kWh"
+   },
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 2",
+    "quote": "Waarvan hernieuwbaar: 0 kWh"
+   },
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 3",
+    "quote": "Waarvan hernieuwbaar: 0 kWh"
+   },
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 4",
+    "quote": "Waarvan hernieuwbaar: 0 kWh"
+   }
+  ]
+ },
+ "b3.electricity_total": {
+  "status": "value",
+  "value": 33.15,
+  "sources": [
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 1",
+    "quote": "Verbruik: 8.900 kWh"
+   },
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 2",
+    "quote": "Verbruik: 7.600 kWh"
+   },
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 3",
+    "quote": "Verbruik: 7.250 kWh"
+   },
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 4",
+    "quote": "Verbruik: 9.400 kWh"
+   }
+  ]
+ },
+ "b3.fuels_renewable": {
+  "status": "value",
+  "value": 0.0,
+  "sources": [
+   {
+    "document": "brandstof.csv",
+    "location": "row 2",
+    "quote": "2025-01 | aardgas | 14200 | kWh"
+   },
+   {
+    "document": "brandstof.csv",
+    "location": "row 3",
+    "quote": "2025-04 | aardgas | 6100 | kWh"
+   },
+   {
+    "document": "brandstof.csv",
+    "location": "row 4",
+    "quote": "2025-10 | aardgas | 8300 | kWh"
+   }
+  ]
+ },
+ "b3.fuels_non_renewable": {
+  "status": "value",
+  "value": 28.6,
+  "sources": [
+   {
+    "document": "brandstof.csv",
+    "location": "row 2",
+    "quote": "2025-01 | aardgas | 14200 | kWh"
+   },
+   {
+    "document": "brandstof.csv",
+    "location": "row 3",
+    "quote": "2025-04 | aardgas | 6100 | kWh"
+   },
+   {
+    "document": "brandstof.csv",
+    "location": "row 4",
+    "quote": "2025-10 | aardgas | 8300 | kWh"
+   }
+  ]
+ },
+ "b3.fuels_total": {
+  "status": "value",
+  "value": 28.6,
+  "sources": [
+   {
+    "document": "brandstof.csv",
+    "location": "row 2",
+    "quote": "2025-01 | aardgas | 14200 | kWh"
+   },
+   {
+    "document": "brandstof.csv",
+    "location": "row 3",
+    "quote": "2025-04 | aardgas | 6100 | kWh"
+   },
+   {
+    "document": "brandstof.csv",
+    "location": "row 4",
+    "quote": "2025-10 | aardgas | 8300 | kWh"
+   }
+  ]
+ },
+ "b3.energy_total": {
+  "status": "value",
+  "value": 61.75,
+  "sources": [
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 1",
+    "quote": "Verbruik: 8.900 kWh"
+   },
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 2",
+    "quote": "Verbruik: 7.600 kWh"
+   },
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 3",
+    "quote": "Verbruik: 7.250 kWh"
+   },
+   {
+    "document": "elektriciteitsfacturen.pdf",
+    "location": "page 4",
+    "quote": "Verbruik: 9.400 kWh"
+   },
+   {
+    "document": "brandstof.csv",
+    "location": "row 2",
+    "quote": "2025-01 | aardgas | 14200 | kWh"
+   },
+   {
+    "document": "brandstof.csv",
+    "location": "row 3",
+    "quote": "2025-04 | aardgas | 6100 | kWh"
+   },
+   {
+    "document": "brandstof.csv",
+    "location": "row 4",
+    "quote": "2025-10 | aardgas | 8300 | kWh"
+   }
+  ]
+ },
+ "b6.water_withdrawal": {
+  "status": "value",
+  "value": 505.0,
+  "sources": [
+   {
+    "document": "water.csv",
+    "location": "row 2",
+    "quote": "2025-Q1 | afname | 85"
+   },
+   {
+    "document": "water.csv",
+    "location": "row 3",
+    "quote": "2025-Q2 | afname | 140"
+   },
+   {
+    "document": "water.csv",
+    "location": "row 4",
+    "quote": "2025-Q3 | afname | 190"
+   },
+   {
+    "document": "water.csv",
+    "location": "row 5",
+    "quote": "2025-Q4 | afname | 90"
+   }
+  ]
+ },
+ "b6.water_consumption": {
+  "status": "not_applicable"
+ },
+ "b6.water_consumption_stress": {
+  "status": "not_applicable"
+ },
+ "b7.circular_principles": {
+  "status": "value",
+  "value": false,
+  "sources": [
+   {
+    "document": "duurzaamheidsnota.pdf",
+    "location": "page 1",
+    "quote": "Wij passen geen circulaire principes toe."
+   }
+  ]
+ },
+ "b7.waste_total": {
+  "status": "value",
+  "value": 44.075,
+  "sources": [
+   {
+    "document": "afval.csv",
+    "location": "row 2",
+    "quote": "2025-03 | groenafval | nee | 22300 | kg | recyclage"
+   },
+   {
+    "document": "afval.csv",
+    "location": "row 3",
+    "quote": "2025-05 | restafval | nee | 1900 | kg | verbranding"
+   },
+   {
+    "document": "afval.csv",
+    "location": "row 4",
+    "quote": "2025-08 | resten gewasbescherming | ja | 75 | kg | verbranding"
+   },
+   {
+    "document": "afval.csv",
+    "location": "row 5",
+    "quote": "2025-11 | groenafval | nee | 19800 | kg | recyclage"
+   }
+  ]
+ },
+ "b7.waste_hazardous": {
+  "status": "value",
+  "value": 0.075,
+  "sources": [
+   {
+    "document": "afval.csv",
+    "location": "row 2",
+    "quote": "2025-03 | groenafval | nee | 22300 | kg | recyclage"
+   },
+   {
+    "document": "afval.csv",
+    "location": "row 3",
+    "quote": "2025-05 | restafval | nee | 1900 | kg | verbranding"
+   },
+   {
+    "document": "afval.csv",
+    "location": "row 4",
+    "quote": "2025-08 | resten gewasbescherming | ja | 75 | kg | verbranding"
+   },
+   {
+    "document": "afval.csv",
+    "location": "row 5",
+    "quote": "2025-11 | groenafval | nee | 19800 | kg | recyclage"
+   }
+  ]
+ },
+ "b7.waste_non_hazardous": {
+  "status": "value",
+  "value": 44.0,
+  "sources": [
+   {
+    "document": "afval.csv",
+    "location": "row 2",
+    "quote": "2025-03 | groenafval | nee | 22300 | kg | recyclage"
+   },
+   {
+    "document": "afval.csv",
+    "location": "row 3",
+    "quote": "2025-05 | restafval | nee | 1900 | kg | verbranding"
+   },
+   {
+    "document": "afval.csv",
+    "location": "row 4",
+    "quote": "2025-08 | resten gewasbescherming | ja | 75 | kg | verbranding"
+   },
+   {
+    "document": "afval.csv",
+    "location": "row 5",
+    "quote": "2025-11 | groenafval | nee | 19800 | kg | recyclage"
+   }
+  ]
+ },
+ "b7.waste_diverted_pct": {
+  "status": "value",
+  "value": 95.52,
+  "sources": [
+   {
+    "document": "afval.csv",
+    "location": "row 2",
+    "quote": "2025-03 | groenafval | nee | 22300 | kg | recyclage"
+   },
+   {
+    "document": "afval.csv",
+    "location": "row 3",
+    "quote": "2025-05 | restafval | nee | 1900 | kg | verbranding"
+   },
+   {
+    "document": "afval.csv",
+    "location": "row 4",
+    "quote": "2025-08 | resten gewasbescherming | ja | 75 | kg | verbranding"
+   },
+   {
+    "document": "afval.csv",
+    "location": "row 5",
+    "quote": "2025-11 | groenafval | nee | 19800 | kg | recyclage"
+   }
+  ]
+ },
+ "b7.material_mass_flow": {
+  "status": "not_applicable"
+ },
+ "b8.employees_permanent": {
+  "status": "value",
+  "value": 19.0,
+  "sources": [
+   {
+    "document": "personeel.xlsx",
+    "location": "Personeel!row 2",
+    "quote": "vast | vrouw | 5"
+   },
+   {
+    "document": "personeel.xlsx",
+    "location": "Personeel!row 3",
+    "quote": "vast | man | 14"
+   }
+  ]
+ },
+ "b8.employees_temporary": {
+  "status": "value",
+  "value": 3.0,
+  "sources": [
+   {
+    "document": "personeel.xlsx",
+    "location": "Personeel!row 4",
+    "quote": "tijdelijk | man | 3"
+   }
+  ]
+ },
+ "b8.employees_female": {
+  "status": "value",
+  "value": 5.0,
+  "sources": [
+   {
+    "document": "personeel.xlsx",
+    "location": "Personeel!row 2",
+    "quote": "vast | vrouw | 5"
+   }
+  ]
+ },
+ "b8.employees_male": {
+  "status": "value",
+  "value": 17.0,
+  "sources": [
+   {
+    "document": "personeel.xlsx",
+    "location": "Personeel!row 3",
+    "quote": "vast | man | 14"
+   },
+   {
+    "document": "personeel.xlsx",
+    "location": "Personeel!row 4",
+    "quote": "tijdelijk | man | 3"
+   }
+  ]
+ },
+ "b8.employees_other": {
+  "status": "value",
+  "value": 0.0,
+  "sources": [
+   {
+    "document": "personeel.xlsx",
+    "location": "Personeel!row 2",
+    "quote": "vast | vrouw | 5"
+   },
+   {
+    "document": "personeel.xlsx",
+    "location": "Personeel!row 3",
+    "quote": "vast | man | 14"
+   },
+   {
+    "document": "personeel.xlsx",
+    "location": "Personeel!row 4",
+    "quote": "tijdelijk | man | 3"
+   }
+  ]
+ },
+ "b8.employees_by_country": {
+  "status": "not_applicable"
+ },
+ "b9.accidents_number": {
+  "status": "value",
+  "value": 1.0,
+  "sources": [
+   {
+    "document": "personeel.xlsx",
+    "location": "Opleiding en veiligheid!row 2",
+    "quote": "Registreerbare arbeidsongevallen | 1"
+   }
+  ]
+ },
+ "b9.fatalities": {
+  "status": "gap"
+ },
+ "b10.minimum_wage_met": {
+  "status": "value",
+  "value": true,
+  "sources": [
+   {
+    "document": "personeel.xlsx",
+    "location": "Opleiding en veiligheid!row 4",
+    "quote": "Alle lonen minstens het minimumloon | ja"
+   }
+  ]
+ },
+ "b10.gender_pay_gap_pct": {
+  "status": "not_applicable"
+ },
+ "b10.collective_bargaining_pct": {
+  "status": "value",
+  "value": 82.0,
+  "sources": [
+   {
+    "document": "personeel.xlsx",
+    "location": "Opleiding en veiligheid!row 3",
+    "quote": "Dekking collectieve arbeidsovereenkomst (%) | 82"
+   }
+  ]
+ },
+ "b10.training_hours_avg": {
+  "status": "value",
+  "value": 13.0,
+  "sources": [
+   {
+    "document": "personeel.xlsx",
+    "location": "Opleiding en veiligheid!row 5",
+    "quote": "Totaal opleidingsuren | 286"
+   },
+   {
+    "document": "personeel.xlsx",
+    "location": "Personeel!row 2",
+    "quote": "vast | vrouw | 5"
+   },
+   {
+    "document": "personeel.xlsx",
+    "location": "Personeel!row 3",
+    "quote": "vast | man | 14"
+   },
+   {
+    "document": "personeel.xlsx",
+    "location": "Personeel!row 4",
+    "quote": "tijdelijk | man | 3"
+   }
+  ]
+ },
+ "b11.convictions_number": {
+  "status": "value",
+  "value": 0.0,
+  "sources": [
+   {
+    "document": "duurzaamheidsnota.pdf",
+    "location": "page 1",
+    "quote": "Veroordelingen voor corruptie of omkoping in 2025: 0"
+   }
+  ]
+ },
+ "b11.fines_amount": {
+  "status": "not_applicable"
+ }
+}

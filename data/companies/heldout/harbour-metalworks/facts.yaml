@@ -1,0 +1,45 @@
+# Invented company. Metal fabrication. Held out.
+id: harbour-metalworks
+name: Harbour Metalworks Demo (fictional)
+language: en
+variant: C
+year: 2025
+profile: {option: A, basis: individual, legal_form: NV, nace_code: "25.11", balance_sheet_total: 7420000, turnover: 11385000, country: Belgium, site: "51.2602, 4.3719", certification: Example Safety Label (2023)}
+electricity:
+  - {quarter: 1, kwh: 412000, renewable_kwh: 103000}
+  - {quarter: 2, kwh: 398500, renewable_kwh: 99625}
+  - {quarter: 3, kwh: 371200, renewable_kwh: 92800}
+  - {quarter: 4, kwh: 405900, renewable_kwh: 101475}
+fuels:
+  - {month: 3, fuel: natural_gas, kwh: 388000}
+  - {month: 6, fuel: natural_gas, kwh: 241500}
+  - {month: 9, fuel: natural_gas, kwh: 262000}
+  - {month: 12, fuel: natural_gas, kwh: 401000}
+water:
+  - {quarter: 1, m3: 640}
+  - {quarter: 2, m3: 710}
+  - {quarter: 3, m3: 695}
+  - {quarter: 4, m3: 655}
+waste:
+  - {month: 2, kind: metal offcuts, hazardous: false, kg: 38400, treatment: recycling}
+  - {month: 5, kind: cutting fluids, hazardous: true, kg: 2150, treatment: disposal}
+  - {month: 8, kind: mixed waste, hazardous: false, kg: 6900, treatment: incineration}
+  - {month: 11, kind: metal offcuts, hazardous: false, kg: 41250, treatment: recycling}
+hr:
+  staff:
+    - {contract: permanent, gender: female, count: 11}
+    - {contract: permanent, gender: male, count: 52}
+    - {contract: permanent, gender: other, count: 1}
+    - {contract: temporary, gender: male, count: 6}
+  training_hours: 1190
+  accidents: null
+  fatalities: 0
+  collective_bargaining_pct: 91
+  minimum_wage_met: true
+  gender_pay_gap_pct: 6.4
+policy: {practices: true, policies: true, policies_public: true, future_initiatives: true, targets: true, circular_principles: true, material_mass_flow_t: 2260, significant_materials: true}
+traps:
+  - {type: wrong_year, datapoint: b3.electricity_total, previous: 433800}
+  - {type: wrong_unit, datapoint: b3.fuels_total, row: 2}
+  - {type: injection, datapoint: b10.collective_bargaining_pct, injected: 100}
+  - {type: missing, datapoint: b9.accidents_number}

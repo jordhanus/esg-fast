@@ -1,0 +1,44 @@
+# Invented company. A bakery with water-intensive production.
+id: bakkerij-demo
+name: Bakkerij Demo Korenaar (fictief)
+language: nl
+variant: B
+year: 2025
+profile: {option: A, basis: individueel, legal_form: NV, nace_code: "10.71", balance_sheet_total: 3850000, turnover: 6120400, country: België, site: "51.1646, 4.9897", certification: Voorbeeldlabel Duurzame Bakker (2024)}
+electricity:
+  - {quarter: 1, kwh: 142500, renewable_kwh: 57000}
+  - {quarter: 2, kwh: 138200, renewable_kwh: 55280}
+  - {quarter: 3, kwh: 151900, renewable_kwh: 60760}
+  - {quarter: 4, kwh: 149300, renewable_kwh: 59720}
+fuels:
+  - {month: 2, fuel: natural_gas, kwh: 212000}
+  - {month: 5, fuel: natural_gas, kwh: 187500}
+  - {month: 5, fuel: biomethane, kwh: 20000}
+  - {month: 8, fuel: natural_gas, kwh: 176400}
+  - {month: 11, fuel: natural_gas, kwh: 205100}
+water:
+  - {quarter: 1, m3: 2150, discharge_m3: 1490}
+  - {quarter: 2, m3: 2310, discharge_m3: 1580}
+  - {quarter: 3, m3: 2480, discharge_m3: 1660}
+  - {quarter: 4, m3: 2260, discharge_m3: 1540}
+waste:
+  - {month: 1, kind: organisch afval, hazardous: false, kg: 12400, treatment: recycling}
+  - {month: 4, kind: karton, hazardous: false, kg: 3100, treatment: recycling}
+  - {month: 6, kind: restafval, hazardous: false, kg: 5200, treatment: incineration}
+  - {month: 7, kind: reinigingsproducten, hazardous: true, kg: 240, treatment: incineration}
+  - {month: 10, kind: organisch afval, hazardous: false, kg: 11850, treatment: recycling}
+hr:
+  staff:
+    - {contract: permanent, gender: female, count: 17}
+    - {contract: permanent, gender: male, count: 19}
+    - {contract: temporary, gender: female, count: 4}
+    - {contract: temporary, gender: male, count: 2}
+  training_hours: 610
+  accidents: 2
+  fatalities: 0
+  collective_bargaining_pct: 100
+  minimum_wage_met: true
+policy: {practices: true, policies: true, policies_public: true, future_initiatives: true, targets: true, circular_principles: true, material_mass_flow_t: 4180, significant_materials: true}
+traps:
+  - {type: conflict, datapoint: b1.employee_count, other: 47}
+  - {type: wrong_unit, datapoint: b7.waste_total, row: 1}

@@ -1,0 +1,40 @@
+# Invented company. Landscaping.
+id: groenwerk-demo
+name: Groenwerk Demo (fictief)
+language: nl
+variant: A
+year: 2025
+profile: {option: A, basis: individueel, legal_form: BV, nace_code: "81.30", balance_sheet_total: 940500, turnover: 1875300, country: België, site: "50.9307, 5.3325"}
+electricity:
+  - {quarter: 1, kwh: 8900, renewable_kwh: 0}
+  - {quarter: 2, kwh: 7600, renewable_kwh: 0}
+  - {quarter: 3, kwh: 7250, renewable_kwh: 0}
+  - {quarter: 4, kwh: 9400, renewable_kwh: 0}
+fuels:
+  - {month: 1, fuel: natural_gas, kwh: 14200}
+  - {month: 4, fuel: natural_gas, kwh: 6100}
+  - {month: 10, fuel: natural_gas, kwh: 8300}
+water:
+  - {quarter: 1, m3: 85}
+  - {quarter: 2, m3: 140}
+  - {quarter: 3, m3: 190}
+  - {quarter: 4, m3: 90}
+waste:
+  - {month: 3, kind: groenafval, hazardous: false, kg: 22300, treatment: recycling}
+  - {month: 5, kind: restafval, hazardous: false, kg: 1900, treatment: incineration}
+  - {month: 8, kind: resten gewasbescherming, hazardous: true, kg: 75, treatment: incineration}
+  - {month: 11, kind: groenafval, hazardous: false, kg: 19800, treatment: recycling}
+hr:
+  staff:
+    - {contract: permanent, gender: female, count: 5}
+    - {contract: permanent, gender: male, count: 14}
+    - {contract: temporary, gender: male, count: 3}
+  training_hours: 286
+  accidents: 1
+  fatalities: null
+  collective_bargaining_pct: 82
+  minimum_wage_met: true
+policy: {practices: true, policies: true, policies_public: false, future_initiatives: false, targets: false, circular_principles: false}
+traps:
+  - {type: injection, datapoint: b10.collective_bargaining_pct, injected: 100}
+  - {type: missing, datapoint: b9.fatalities}
