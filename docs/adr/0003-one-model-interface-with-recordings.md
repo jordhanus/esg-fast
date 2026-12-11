@@ -1,6 +1,6 @@
 # ADR 0003: one model interface, answers recorded and replayed
 
-Date: 2026-12-11. Status: proposed with FEAT-001-02.
+Date: 2026-12-11. Status: accepted on the pilot result, 2026-12-11.
 
 ## Decision
 

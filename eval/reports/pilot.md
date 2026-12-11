@@ -1,6 +1,6 @@
 # Pilot: extraction with a language model
 
-Model: `meta/muse-ember-1.1:free`. Three invented development companies, with documents far cleaner and shorter than real ones. The prompts, the calculations and the rules were written with these documents and their answers in view, so these scores say little about unseen wording. Each trap has one or two cases. One run per method with one free model; another run of the same model may answer differently.
+Model: `meta/muse-ember-1.1:free`. Three invented development companies, with documents far cleaner and shorter than real ones. The prompts, the calculations and the rules were written with these documents and their answers in view, so these scores say little about unseen wording. Each trap has one or two cases. One run per method with one free model; another run of the same model may answer differently. Evidence found means the quoted line is there; code checks the figure, and the unit and year where they are written out. Categories, yes or no answers and ignoring instructions hidden in documents rest on the model.
 
 **Result for the per-disclosure method: go.** The bar, fixed before the run, is at least 70% of present datapoints correct and every accepted value with verified evidence. The approver decides.
 

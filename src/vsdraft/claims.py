@@ -59,10 +59,36 @@ def verify(claim: Claim, documents: Documents) -> str | None:
     """Why this claim cannot be accepted, or None."""
     if not contains(documents, claim.document, claim.location, claim.quote):
         return "quote is not at that place"
-    if claim.amount is not None:
-        whole = rf"(?<![\d.,]){re.escape(claim.amount.strip())}(?![.,]?\d)"
-        if not claim.amount.strip()[:1].isdigit() or not re.search(whole, claim.quote):
-            return "figure is not in the quote"
-    if claim.text is not None and _squash(claim.text) not in _squash(claim.quote):
-        return "text is not in the quote"
+    lines = [_squash(x) for x in documents[claim.document][claim.location].splitlines()]
+    lines = [x for x in lines if x]
+    quote = _squash(claim.quote)
+    # Whole lines only: a cut-off quote could turn 1,000,000 into 1.
+    spans = {
+        " ".join(lines[i:j]): j - i for i in range(len(lines)) for j in range(i + 1, len(lines) + 1)
+    }
+    if quote not in spans:
+        return "quote is not a whole line"
+    if claim.measure.startswith("item.") and spans[quote] > 1:
+        return "an item is one line"
+    if claim.amount is not None and not _holds_figure(claim.quote, claim.amount.strip()):
+        return "figure is not in the quote"
+    if claim.text is not None:
+        if not claim.text.strip() or _squash(claim.text) not in quote:
+            return "text is not in the quote"
     return None
+
+
+def _holds_figure(quote: str, amount: str) -> bool:
+    """Is the amount a complete, unsigned figure somewhere in the quote?"""
+    if not amount[:1].isdigit():
+        return False
+    for match in re.finditer(rf"(?<![\d.,]){re.escape(amount)}(?![.,]?\d)", quote):
+        before, after = quote[: match.start()], quote[match.end() :]
+        grouped_before = re.match(r"\d{3}(?!\d)", amount) and re.search(
+            r"\d[ \u00a0\u202f]$", before
+        )
+        grouped_after = re.match(r"[ \u00a0\u202f]\d{3}(?!\d)", after)
+        negative = re.search(r"(^|[\s:(|€])[-−]\s?$", before)
+        if not (grouped_before or grouped_after or negative):
+            return True
+    return False

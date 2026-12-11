@@ -10,9 +10,17 @@ from vsdraft.reader import Documents
 # unit of the catalogue -> accepted spellings and the factor to get there
 UNITS = {
     "MWh": {"mwh": 1, "kwh": 0.001, "gwh": 1000, "gj": 1 / 3.6},
-    "m3": {"m3": 1, "m³": 1, "liter": 0.001, "litre": 0.001, "l": 0.001},
-    "t": {"t": 1, "ton": 1, "tonne": 1, "tonnes": 1, "kg": 0.001},
-    "EUR": {"eur": 1, "euro": 1, "€": 1, "keur": 1000, "meur": 1_000_000},
+    "m3": {
+        "m3": 1,
+        "m³": 1,
+        "liter": 0.001,
+        "liters": 0.001,
+        "litre": 0.001,
+        "litres": 0.001,
+        "l": 0.001,
+    },
+    "t": {"t": 1, "ton": 1, "tons": 1, "tonne": 1, "tonnes": 1, "kg": 0.001},
+    "EUR": {"eur": 1, "euro": 1, "€": 1, "keur": 1000, "k€": 1000, "meur": 1_000_000},
 }
 # which totals a line item feeds: when one line is rejected, they are all withheld
 FEEDS = {
@@ -45,6 +53,42 @@ ITEM_UNIT = {
     "item.water_discharged": "m3",
     "item.waste": "t",
 }
+
+
+# text answers of which a company can have several
+SEVERAL = {"b1.certifications", "b1.site_geolocation", "b1.subsidiaries", "b8.employees_by_country"}
+
+
+def _written(units, text: str) -> set[str]:
+    """Which of these units are spelled out in the text."""
+    text = text.casefold()
+    return {u for u in units if re.search(rf"(?<![a-z€]){re.escape(u)}(?![a-z0-9³])", text)}
+
+
+def _check_source(claim: Claim, documents: Documents, year: int) -> str | None:
+    """Unit and year as the source spells them, where it does."""
+    point = load_catalogue().get(claim.measure)
+    unit = ITEM_UNIT.get(claim.measure) or (point.unit if point else None)
+    if unit in UNITS:
+        claimed = (claim.unit or "").strip().casefold()
+        places = documents[claim.document]
+        # on the line itself, else on its page or in the header of its table
+        nearby = [claim.quote, places[claim.location] + "\n" + next(iter(places.values()))]
+        for text in nearby:
+            written = _written(UNITS[unit], text)
+            if written:
+                if UNITS[unit].get(claimed) not in {UNITS[unit][u] for u in written}:
+                    return f"unit {claim.unit!r} is not the one written there"
+                break
+        else:
+            return f"unit {claim.unit!r} is not written there"
+    if claim.amount is not None:
+        # "2025", "2025-01" and "31/12/2025", but not the figure itself
+        rest = claim.quote.replace(claim.amount, " ")
+        years = {int(y) for y in re.findall(r"(?<![\d.,])20\d\d(?![\d.,]\d)(?!\d)", rest)}
+        if years and year not in years:
+            return f"the line is about {sorted(years)}"
+    return None
 
 
 def to_number(text: str) -> float:
@@ -95,18 +139,22 @@ def _evidence(claims) -> list[Evidence]:
 
 
 def assemble(
-    claims: list[Claim], documents: Documents, year: int
+    claims: list[Claim], documents: Documents, year: int, failed: set[str] = frozenset()
 ) -> tuple[list[Prediction], list[str]]:
-    """Predictions for a reporting year, and a line for every claim that was rejected."""
+    """Predictions for a reporting year, and a line for every claim that was rejected.
+
+    `failed` names line items that may be incomplete, so their totals are withheld.
+    """
     catalogue = load_catalogue()
-    rejected, withheld, accepted = [], set(), []
+    rejected, accepted, unsafe = [], [], set()
+    withheld = {prefix for item in failed for prefix in FEEDS.get(item, [])}
     for claim in claims:
         point = catalogue.get(claim.measure)
         # Another year's figure is not an error, it is simply not about this report.
         # A text such as a certificate may carry the year it was obtained.
         if claim.year not in (None, year) and not (point and point.type == "text"):
             continue
-        reason = verify(claim, documents)
+        reason = verify(claim, documents) or _check_source(claim, documents, year)
         if not reason:
             try:
                 accepted.append((claim, _value(claim)))
@@ -115,6 +163,7 @@ def assemble(
                 reason = str(error)
         rejected.append(f"{claim.measure} at {claim.document} {claim.location}: {reason}")
         withheld.update(FEEDS.get(claim.measure, []))
+        unsafe.add(claim.measure)  # a direct answer is not reported past a rejected rival
 
     found: dict[str, Prediction] = {}
 
@@ -141,11 +190,19 @@ def assemble(
         if not claim.measure.startswith("item."):
             direct.setdefault(claim.measure, []).append((claim, value))
     for datapoint, entries in direct.items():
+        if datapoint in unsafe:
+            continue
+        if datapoint in SEVERAL:
+            joined = "; ".join(dict.fromkeys(v.strip() for _, v in entries))
+            add(datapoint, joined, [c for c, _ in entries])
+            continue
         values = {v.strip().casefold() if isinstance(v, str) else v for _, v in entries}
         if len(values) == 1:
             add(datapoint, entries[0][1], [c for c, _ in entries])
         else:
             conflict(datapoint, [c for c, _ in entries])
+            if datapoint not in found:
+                rejected.append(f"{datapoint}: different values on one line, not reported")
 
     # Line items: the same line named twice counts once.
     items: dict[str, dict] = {}
@@ -162,8 +219,10 @@ def assemble(
 
     used, green = rows("item.electricity"), rows("item.electricity_renewable")
     total("b3.electricity_total", used)
-    total("b3.electricity_renewable", green)
-    if used and green:
+    # A split is only right when every consumption line has its renewable figure.
+    places = [sorted((c.document, c.location) for c, _ in part) for part in (used, green)]
+    if green and places[0] == places[1]:
+        total("b3.electricity_renewable", green)
         total("b3.electricity_non_renewable", used + [(c, -v) for c, v in green])
     fuels = rows("item.fuel")
     if fuels:

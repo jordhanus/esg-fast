@@ -25,7 +25,10 @@ LIMITS = (
     "The prompts, the calculations and the rules were written with these documents and their "
     "answers in view, so these scores say little about unseen wording. "
     "Each trap has one or two cases. One run per method with one "
-    "free model; another run of the same model may answer differently."
+    "free model; another run of the same model may answer differently. Evidence found means the "
+    "quoted line is there; code checks the figure, and the unit and year where they are written "
+    "out. Categories, yes or no answers and ignoring instructions hidden in documents rest on "
+    "the model."
 )
 
 
@@ -35,7 +38,8 @@ def run(send: Send | None = None) -> dict:
     totals: dict[str, dict] = {}
     logs: dict[str, list[str]] = {m: [] for m in METHODS[:2]}
     for company in load_companies(["dev"]):
-        documents = read_documents(company.path / "documents")
+        unread: list[str] = []
+        documents = read_documents(company.path / "documents", unread)
         answers, traps = company.answers, company.facts.traps
         for method in METHODS[:2]:
             folder = RECORDINGS / "dev" / company.facts.id
@@ -44,7 +48,7 @@ def run(send: Send | None = None) -> dict:
                 model, documents, company.facts.year, per_disclosure=method == "per disclosure"
             )
             results[method] += score(answers, predictions, documents, traps)
-            logs[method] += [f"{company.facts.id}: {line}" for line in log]
+            logs[method] += [f"{company.facts.id}: {line}" for line in unread + log]
             for key, value in model.totals().items():
                 entry = totals.setdefault(method, {})
                 entry[key] = round(entry.get(key, 0) + value, 4)

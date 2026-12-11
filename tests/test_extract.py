@@ -74,3 +74,22 @@ def test_selection_keeps_every_document_the_development_answers_come_from():
             read = {name for call in calls for name in select(call, documents)}
             missing = {s.document for s in answer.sources} - read
             assert not missing, (company.facts.id, datapoint, missing)
+
+
+def test_a_failed_call_or_unknown_item_withholds_what_it_feeds(tmp_path):
+    docs = {"a.pdf": {"page 1": "Employees: 9\nDiesel 50 kWh\nGas 100 kWh"}}
+    base = {"document": "a.pdf", "location": "page 1", "unit": "kWh"}
+    stated = {**base, "measure": "item.headcount_stated", "quote": "Employees: 9", "amount": "9"}
+    gas = {**base, "measure": "item.fuel", "quote": "Gas 100 kWh", "amount": "100"}
+    wrong = {**base, "measure": "item.fuels", "quote": "Diesel 50 kWh", "amount": "50"}
+
+    def answers(n, user):
+        if "item.headcount_stated" in user:
+            return claims(stated)
+        if "item.fuel:" in user:
+            return claims({**gas, "renewable": False}, wrong)
+        return "no json" if "item.staff" in user else claims()
+
+    llm, _ = model(tmp_path, answers)
+    predictions, log = extract(llm, docs, year=2025)
+    assert predictions == [] and log

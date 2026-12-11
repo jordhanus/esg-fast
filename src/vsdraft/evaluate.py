@@ -1,6 +1,8 @@
-"""Score the baseline on both sets and compare with the accepted run.
+"""Score the baseline and the model method on both sets and compare with the accepted runs.
 
-`python -m vsdraft.evaluate` fails on a drop; add `--accept` to record a new run.
+`python -m vsdraft.evaluate` replays recorded answers and fails on a drop. `--record` fetches
+missing answers, `--accept` records a new accepted run. Only scores are printed, so the
+held-out companies can be run without looking at them.
 """
 
 import hashlib
@@ -11,12 +13,26 @@ from pathlib import Path
 from vsdraft import baseline
 from vsdraft.catalogue import load_catalogue
 from vsdraft.companies import SETS, load_companies
+from vsdraft.extract import extract
+from vsdraft.llm import Model, Send, load_settings, openrouter
 from vsdraft.reader import read_documents
 from vsdraft.score import score, summarise
 
 EVAL = Path(__file__).resolve().parents[2] / "eval"
 ACCEPTED = EVAL / "accepted.json"
 REPORT = EVAL / "reports" / "baseline.md"
+RECORDINGS = EVAL / "recordings"
+MODEL_ACCEPTED = EVAL / "accepted_model.json"
+MODEL_REPORT = EVAL / "reports" / "model.md"
+MODEL_LIMITS = (
+    "All companies are invented and their documents are far cleaner than real ones. One author "
+    "wrote the facts and all layouts, so the held-out score is not independent. Prompts and "
+    "calculations were written with the development documents and answers in view; the held-out "
+    "companies were first run after they were frozen. The held-out set is two companies and each "
+    "trap has one or two cases. The score replays one recorded run of one free model; a new run "
+    "may differ. Evidence found means the quoted line is there; categories, yes or no answers "
+    "and ignoring instructions hidden in documents rest on the model."
+)
 LIMITS = (
     "All companies are invented and their documents are far cleaner than real ones. One author "
     "wrote the facts, all layouts and the rules, so the held-out score is not independent. The "
@@ -41,14 +57,37 @@ def _fingerprint(companies) -> str:
     return hashlib.sha256(json.dumps(content, sort_keys=True).encode()).hexdigest()[:16]
 
 
-def evaluate(predict=baseline.predict) -> dict:
+def by_rules(company, documents):
+    return baseline.predict(documents)
+
+
+def by_model(send: Send | None = None, totals: dict | None = None):
+    """The per-disclosure method; without `send` it only replays."""
+    settings = load_settings()
+
+    def predict(company, documents):
+        folder = RECORDINGS / company.set_name / company.facts.id
+        model = Model(settings, folder, send=send, ledger=RECORDINGS)
+        predictions, _ = extract(model, documents, company.facts.year)
+        if totals is not None:
+            for key, value in model.totals().items():
+                entry = totals.setdefault(company.set_name, {})
+                entry[key] = round(entry.get(key, 0) + value, 4)
+        return predictions
+
+    return predict
+
+
+def evaluate(predict=by_rules) -> dict:
     scores = {}
     for name in SETS:
         results = []
         companies = load_companies([name])
         for company in companies:
             documents = read_documents(company.path / "documents")
-            results += score(company.answers, predict(documents), documents, company.facts.traps)
+            results += score(
+                company.answers, predict(company, documents), documents, company.facts.traps
+            )
         disclosures = {}
         for disclosure in dict.fromkeys(p.disclosure for p in load_catalogue().values()):
             subset = [r for r in results if load_catalogue()[r.datapoint].disclosure == disclosure]
@@ -89,13 +128,13 @@ def _share(part: int, whole: int) -> str:
     return f"{part / whole:.0%} ({part} of {whole})" if whole else "n/a"
 
 
-def render(scores: dict) -> str:
+def render(scores: dict, title="Baseline: rules without a language model", limits=LIMITS) -> str:
     sets = list(scores)
     overall = [scores[s]["overall"] for s in sets]
     lines = [
-        "# Baseline: rules without a language model",
+        f"# {title}",
         "",
-        LIMITS,
+        limits,
         "",
         "| Measure | " + " | ".join(sets) + " |",
         "|---|" + "---|" * len(sets),
@@ -139,21 +178,48 @@ def render(scores: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
-def write_report(report: str) -> None:
-    REPORT.parent.mkdir(parents=True, exist_ok=True)
-    REPORT.write_text(report, "utf-8")
+def model_run(send: Send | None = None) -> tuple[dict, str]:
+    """Scores of the model method and their report."""
+    totals: dict = {}
+    scores = evaluate(by_model(send, totals))
+    title = f"Model extraction, per disclosure: `{load_settings().model}`"
+    cost = [
+        "",
+        "## Cost and time",
+        "",
+        "| Set | calls | prompt tokens | completion tokens | US dollars | seconds |",
+        "|---|---|---|---|---|---|",
+        *[
+            f"| {name} | {t['calls']} | {t['prompt_tokens']} | {t['completion_tokens']} | "
+            f"{t['cost_usd']} | {t['seconds']:.0f} |"
+            for name, t in totals.items()
+        ],
+    ]
+    return scores, render(scores, title, MODEL_LIMITS) + "\n".join(cost) + "\n"
+
+
+def write_report(report: str, path: Path | None = None) -> None:
+    path = path or REPORT
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(report, "utf-8")
 
 
 def main(argv: list[str]) -> int:
-    scores = evaluate()
-    report = render(scores)
-    print(report)
-    write_report(report)
-    if "--accept" in argv:
-        ACCEPTED.write_text(json.dumps(scores, indent=1) + "\n", "utf-8")
-        print("accepted")
-        return 0
-    problems = regressions(scores, json.loads(ACCEPTED.read_text("utf-8")))
+    rules = evaluate()
+    runs = [
+        (rules, render(rules), REPORT, ACCEPTED),
+        (*model_run(openrouter if "--record" in argv else None), MODEL_REPORT, MODEL_ACCEPTED),
+    ]
+    problems = []
+    for scores, report, report_path, accepted in runs:
+        print(report)
+        write_report(report, report_path)
+        if "--accept" in argv:
+            accepted.write_text(json.dumps(scores, indent=1) + "\n", "utf-8")
+            print("accepted")
+        else:
+            old = json.loads(accepted.read_text("utf-8"))
+            problems += [f"{report_path.stem} {p}" for p in regressions(scores, old)]
     for problem in problems:
         print(f"FAIL {problem}")
     return 1 if problems else 0

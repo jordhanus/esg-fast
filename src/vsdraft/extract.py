@@ -4,7 +4,7 @@ import re
 
 from pydantic import ValidationError
 
-from vsdraft.calculate import assemble
+from vsdraft.calculate import NEEDS, assemble
 from vsdraft.catalogue import load_catalogue
 from vsdraft.claims import Claim, Claims, schema
 from vsdraft.llm import Model
@@ -122,7 +122,7 @@ def extract(
     """Predictions and a log of what was rejected or failed."""
     groups = [[d] for d in DISCLOSURES] if per_disclosure else [list(DISCLOSURES)]
     system = SYSTEM.format(year=year)
-    claims, log = [], []
+    claims, log, failed = [], [], set()
     for group in groups:
         wanted = {k: v for d in group for k, v in measures(d).items()}
         chosen = select(group[0], documents) if per_disclosure else documents
@@ -131,11 +131,15 @@ def extract(
         answer = _ask(model, system, user)
         if answer is None:
             log.append(f"{', '.join(group)}: no usable answer from the model")
+            failed.update(k for k in wanted if k.startswith("item."))
             continue
         for claim in answer:
             if claim.measure in wanted:
                 claims.append(claim)
             else:
                 log.append(f"{claim.measure}: not asked in this call, ignored")
-    predictions, rejected = assemble(claims, documents, year)
+                if claim.measure.startswith("item.") and claim.measure not in NEEDS:
+                    # a misnamed line may be missing from any total of this call
+                    failed.update(k for k in wanted if k.startswith("item."))
+    predictions, rejected = assemble(claims, documents, year, failed)
     return predictions, log + rejected
