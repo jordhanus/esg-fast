@@ -38,8 +38,17 @@ def read_document(path: Path) -> dict[str, str]:
     raise ValueError(f"unsupported document type: {path.name}")
 
 
-def read_documents(folder: Path) -> Documents:
-    return {path.name: read_document(path) for path in sorted(folder.iterdir())}
+def read_documents(folder: Path, problems: list[str] | None = None) -> Documents:
+    """All documents of a folder. With `problems`, a bad file is named there and skipped."""
+    documents = {}
+    for path in sorted(folder.iterdir()):
+        try:
+            documents[path.name] = read_document(path)
+        except Exception as error:  # parsers raise many unrelated types
+            if problems is None:
+                raise
+            problems.append(f"{path.name}: {type(error).__name__}: {error}")
+    return documents
 
 
 def _squash(text: str) -> str:
