@@ -40,12 +40,12 @@ All tests pass, a fresh-context review is done, the results below are filled in,
 
 ## 6. Results
 
-Run on 2026-12-11, locally. The pipeline has not run on GitHub yet: there is no remote.
+Run on 2026-12-11, locally.
 
 | Test | Result |
 |---|---|
 | TEST-1 | Pass |
-| TEST-2 | **Open: approver**. Parts left out of the listed disclosures are named at the top of `catalogue.yaml` |
+| TEST-2 | Pass: confirmed by the approver, 2026-12-11. Parts left out of the listed disclosures are named at the top of `catalogue.yaml` |
 | TEST-3 to TEST-9 | Pass |
 | TEST-10 | Pass locally: an accepted score raised by one gave `FAIL dev: correct fell` and exit 1; a deliberately failing test made `make test` exit 1 |
 
