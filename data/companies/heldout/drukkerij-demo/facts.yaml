@@ -1,0 +1,40 @@
+# Invented company. A print shop. Held out.
+id: drukkerij-demo
+name: Drukkerij Demo Letterhuis (fictief)
+language: nl
+variant: C
+year: 2025
+profile: {option: A, basis: individuele, legal_form: CV, nace_code: "18.12", balance_sheet_total: 1620000, turnover: 2940800, country: België, site: "50.8279, 3.2647"}
+electricity:
+  - {quarter: 1, kwh: 46200, renewable_kwh: 46200}
+  - {quarter: 2, kwh: 43800, renewable_kwh: 43800}
+  - {quarter: 3, kwh: 39500, renewable_kwh: 39500}
+  - {quarter: 4, kwh: 48100, renewable_kwh: 48100}
+fuels:
+  - {month: 1, fuel: natural_gas, kwh: 31500}
+  - {month: 4, fuel: natural_gas, kwh: 12800}
+  - {month: 10, fuel: natural_gas, kwh: 22400}
+water:
+  - {quarter: 1, m3: 96}
+  - {quarter: 2, m3: 102}
+  - {quarter: 3, m3: 88}
+  - {quarter: 4, m3: 99}
+waste:
+  - {month: 2, kind: papiersnippers, hazardous: false, kg: 14300, treatment: recycling}
+  - {month: 6, kind: inktresten, hazardous: true, kg: 410, treatment: incineration}
+  - {month: 9, kind: restafval, hazardous: false, kg: 2750, treatment: incineration}
+  - {month: 12, kind: pallets, hazardous: false, kg: 1600, treatment: reuse}
+hr:
+  staff:
+    - {contract: permanent, gender: female, count: 9}
+    - {contract: permanent, gender: male, count: 12}
+    - {contract: temporary, gender: female, count: 2}
+  training_hours: 207
+  accidents: 0
+  fatalities: 0
+  collective_bargaining_pct: 100
+  minimum_wage_met: true
+policy: {practices: true, policies: true, policies_public: false, future_initiatives: true, targets: true, circular_principles: null, significant_materials: true}
+traps:
+  - {type: conflict, datapoint: b1.employee_count, other: 26}
+  - {type: missing, datapoint: b7.circular_principles}

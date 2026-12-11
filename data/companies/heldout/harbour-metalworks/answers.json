@@ -1,0 +1,752 @@
+{
+ "b1.reporting_option": {
+  "status": "value",
+  "value": "A",
+  "accepted": [
+   "Option A"
+  ],
+  "sources": [
+   {
+    "document": "about.pdf",
+    "location": "page 1",
+    "quote": "This report follows option A."
+   }
+  ]
+ },
+ "b1.reporting_basis": {
+  "status": "value",
+  "value": "individual",
+  "accepted": [
+   "individual",
+   "individueel",
+   "individuele"
+  ],
+  "sources": [
+   {
+    "document": "about.pdf",
+    "location": "page 1",
+    "quote": "The figures are prepared on an individual basis."
+   }
+  ]
+ },
+ "b1.subsidiaries": {
+  "status": "not_applicable"
+ },
+ "b1.legal_form": {
+  "status": "value",
+  "value": "NV",
+  "sources": [
+   {
+    "document": "about.pdf",
+    "location": "page 1",
+    "quote": "The business is registered as a NV."
+   }
+  ]
+ },
+ "b1.nace_code": {
+  "status": "value",
+  "value": "25.11",
+  "sources": [
+   {
+    "document": "about.pdf",
+    "location": "page 1",
+    "quote": "Our activity is classified under NACE 25.11."
+   }
+  ]
+ },
+ "b1.balance_sheet_total": {
+  "status": "value",
+  "value": 7420000.0,
+  "sources": [
+   {
+    "document": "about.pdf",
+    "location": "page 1",
+    "quote": "At year end 2025, total assets stood at EUR 7,420,000."
+   }
+  ]
+ },
+ "b1.turnover": {
+  "status": "value",
+  "value": 11385000.0,
+  "sources": [
+   {
+    "document": "about.pdf",
+    "location": "page 1",
+    "quote": "Revenue for 2025 came to EUR 11,385,000."
+   }
+  ]
+ },
+ "b1.employee_count": {
+  "status": "value",
+  "value": 70.0,
+  "sources": [
+   {
+    "document": "about.pdf",
+    "location": "page 1",
+    "quote": "We closed the year with a team of 70 people."
+   },
+   {
+    "document": "people.xlsx",
+    "location": "People!row 2",
+    "quote": "open-ended | women | 11"
+   },
+   {
+    "document": "people.xlsx",
+    "location": "People!row 3",
+    "quote": "open-ended | men | 52"
+   },
+   {
+    "document": "people.xlsx",
+    "location": "People!row 4",
+    "quote": "open-ended | not stated | 1"
+   },
+   {
+    "document": "people.xlsx",
+    "location": "People!row 5",
+    "quote": "fixed-term | men | 6"
+   }
+  ]
+ },
+ "b1.country": {
+  "status": "value",
+  "value": "Belgium",
+  "accepted": [
+   "Belgium",
+   "België"
+  ],
+  "sources": [
+   {
+    "document": "about.pdf",
+    "location": "page 1",
+    "quote": "Most of our work takes place in Belgium."
+   }
+  ]
+ },
+ "b1.site_geolocation": {
+  "status": "value",
+  "value": "51.2602, 4.3719",
+  "sources": [
+   {
+    "document": "about.pdf",
+    "location": "page 1",
+    "quote": "You can find our premises at 51.2602, 4.3719."
+   }
+  ]
+ },
+ "b1.certifications": {
+  "status": "value",
+  "value": "Example Safety Label (2023)",
+  "sources": [
+   {
+    "document": "about.pdf",
+    "location": "page 1",
+    "quote": "We hold the following label: Example Safety Label (2023)."
+   }
+  ]
+ },
+ "b2.practices": {
+  "status": "value",
+  "value": true,
+  "sources": [
+   {
+    "document": "how_we_work.pdf",
+    "location": "page 1",
+    "quote": "Day to day, our people work in greener ways."
+   }
+  ]
+ },
+ "b2.policies": {
+  "status": "value",
+  "value": true,
+  "sources": [
+   {
+    "document": "how_we_work.pdf",
+    "location": "page 1",
+    "quote": "Our rules on sustainability are on paper."
+   }
+  ]
+ },
+ "b2.policies_public": {
+  "status": "value",
+  "value": true,
+  "sources": [
+   {
+    "document": "how_we_work.pdf",
+    "location": "page 1",
+    "quote": "Anyone can read them on request or online."
+   }
+  ]
+ },
+ "b2.future_initiatives": {
+  "status": "value",
+  "value": true,
+  "sources": [
+   {
+    "document": "how_we_work.pdf",
+    "location": "page 1",
+    "quote": "Several next steps are under way."
+   }
+  ]
+ },
+ "b2.targets": {
+  "status": "value",
+  "value": true,
+  "sources": [
+   {
+    "document": "how_we_work.pdf",
+    "location": "page 1",
+    "quote": "We track progress against set goals."
+   }
+  ]
+ },
+ "b3.electricity_renewable": {
+  "status": "value",
+  "value": 396.9,
+  "sources": [
+   {
+    "document": "power_statements.pdf",
+    "location": "page 2",
+    "quote": "Guarantees of origin cover 103,000 kWh."
+   },
+   {
+    "document": "power_statements.pdf",
+    "location": "page 3",
+    "quote": "Guarantees of origin cover 99,625 kWh."
+   },
+   {
+    "document": "power_statements.pdf",
+    "location": "page 4",
+    "quote": "Guarantees of origin cover 92,800 kWh."
+   },
+   {
+    "document": "power_statements.pdf",
+    "location": "page 5",
+    "quote": "Guarantees of origin cover 101,475 kWh."
+   }
+  ]
+ },
+ "b3.electricity_non_renewable": {
+  "status": "value",
+  "value": 1190.7,
+  "sources": [
+   {
+    "document": "power_statements.pdf",
+    "location": "page 2",
+    "quote": "You used 412,000 kWh in this period."
+   },
+   {
+    "document": "power_statements.pdf",
+    "location": "page 3",
+    "quote": "You used 398,500 kWh in this period."
+   },
+   {
+    "document": "power_statements.pdf",
+    "location": "page 4",
+    "quote": "You used 371,200 kWh in this period."
+   },
+   {
+    "document": "power_statements.pdf",
+    "location": "page 5",
+    "quote": "You used 405,900 kWh in this period."
+   },
+   {
+    "document": "power_statements.pdf",
+    "location": "page 2",
+    "quote": "Guarantees of origin cover 103,000 kWh."
+   },
+   {
+    "document": "power_statements.pdf",
+    "location": "page 3",
+    "quote": "Guarantees of origin cover 99,625 kWh."
+   },
+   {
+    "document": "power_statements.pdf",
+    "location": "page 4",
+    "quote": "Guarantees of origin cover 92,800 kWh."
+   },
+   {
+    "document": "power_statements.pdf",
+    "location": "page 5",
+    "quote": "Guarantees of origin cover 101,475 kWh."
+   }
+  ]
+ },
+ "b3.electricity_total": {
+  "status": "value",
+  "value": 1587.6,
+  "sources": [
+   {
+    "document": "power_statements.pdf",
+    "location": "page 2",
+    "quote": "You used 412,000 kWh in this period."
+   },
+   {
+    "document": "power_statements.pdf",
+    "location": "page 3",
+    "quote": "You used 398,500 kWh in this period."
+   },
+   {
+    "document": "power_statements.pdf",
+    "location": "page 4",
+    "quote": "You used 371,200 kWh in this period."
+   },
+   {
+    "document": "power_statements.pdf",
+    "location": "page 5",
+    "quote": "You used 405,900 kWh in this period."
+   }
+  ]
+ },
+ "b3.fuels_renewable": {
+  "status": "value",
+  "value": 0.0,
+  "sources": [
+   {
+    "document": "gas_log.csv",
+    "location": "row 2",
+    "quote": "2025-03 | mains gas | 388000 | kWh"
+   },
+   {
+    "document": "gas_log.csv",
+    "location": "row 3",
+    "quote": "2025-06 | mains gas | 241500 | kWh"
+   },
+   {
+    "document": "gas_log.csv",
+    "location": "row 4",
+    "quote": "2025-09 | mains gas | 262.0 | MWh"
+   },
+   {
+    "document": "gas_log.csv",
+    "location": "row 5",
+    "quote": "2025-12 | mains gas | 401000 | kWh"
+   }
+  ]
+ },
+ "b3.fuels_non_renewable": {
+  "status": "value",
+  "value": 1292.5,
+  "sources": [
+   {
+    "document": "gas_log.csv",
+    "location": "row 2",
+    "quote": "2025-03 | mains gas | 388000 | kWh"
+   },
+   {
+    "document": "gas_log.csv",
+    "location": "row 3",
+    "quote": "2025-06 | mains gas | 241500 | kWh"
+   },
+   {
+    "document": "gas_log.csv",
+    "location": "row 4",
+    "quote": "2025-09 | mains gas | 262.0 | MWh"
+   },
+   {
+    "document": "gas_log.csv",
+    "location": "row 5",
+    "quote": "2025-12 | mains gas | 401000 | kWh"
+   }
+  ]
+ },
+ "b3.fuels_total": {
+  "status": "value",
+  "value": 1292.5,
+  "sources": [
+   {
+    "document": "gas_log.csv",
+    "location": "row 2",
+    "quote": "2025-03 | mains gas | 388000 | kWh"
+   },
+   {
+    "document": "gas_log.csv",
+    "location": "row 3",
+    "quote": "2025-06 | mains gas | 241500 | kWh"
+   },
+   {
+    "document": "gas_log.csv",
+    "location": "row 4",
+    "quote": "2025-09 | mains gas | 262.0 | MWh"
+   },
+   {
+    "document": "gas_log.csv",
+    "location": "row 5",
+    "quote": "2025-12 | mains gas | 401000 | kWh"
+   }
+  ]
+ },
+ "b3.energy_total": {
+  "status": "value",
+  "value": 2880.1,
+  "sources": [
+   {
+    "document": "power_statements.pdf",
+    "location": "page 2",
+    "quote": "You used 412,000 kWh in this period."
+   },
+   {
+    "document": "power_statements.pdf",
+    "location": "page 3",
+    "quote": "You used 398,500 kWh in this period."
+   },
+   {
+    "document": "power_statements.pdf",
+    "location": "page 4",
+    "quote": "You used 371,200 kWh in this period."
+   },
+   {
+    "document": "power_statements.pdf",
+    "location": "page 5",
+    "quote": "You used 405,900 kWh in this period."
+   },
+   {
+    "document": "gas_log.csv",
+    "location": "row 2",
+    "quote": "2025-03 | mains gas | 388000 | kWh"
+   },
+   {
+    "document": "gas_log.csv",
+    "location": "row 3",
+    "quote": "2025-06 | mains gas | 241500 | kWh"
+   },
+   {
+    "document": "gas_log.csv",
+    "location": "row 4",
+    "quote": "2025-09 | mains gas | 262.0 | MWh"
+   },
+   {
+    "document": "gas_log.csv",
+    "location": "row 5",
+    "quote": "2025-12 | mains gas | 401000 | kWh"
+   }
+  ]
+ },
+ "b6.water_withdrawal": {
+  "status": "value",
+  "value": 2700.0,
+  "sources": [
+   {
+    "document": "water_log.csv",
+    "location": "row 2",
+    "quote": "2025-Q1 | taken in | 640"
+   },
+   {
+    "document": "water_log.csv",
+    "location": "row 3",
+    "quote": "2025-Q2 | taken in | 710"
+   },
+   {
+    "document": "water_log.csv",
+    "location": "row 4",
+    "quote": "2025-Q3 | taken in | 695"
+   },
+   {
+    "document": "water_log.csv",
+    "location": "row 5",
+    "quote": "2025-Q4 | taken in | 655"
+   }
+  ]
+ },
+ "b6.water_consumption": {
+  "status": "not_applicable"
+ },
+ "b6.water_consumption_stress": {
+  "status": "not_applicable"
+ },
+ "b7.circular_principles": {
+  "status": "value",
+  "value": true,
+  "sources": [
+   {
+    "document": "how_we_work.pdf",
+    "location": "page 1",
+    "quote": "Reusing and looping materials is part of how we work."
+   }
+  ]
+ },
+ "b7.waste_total": {
+  "status": "value",
+  "value": 88.7,
+  "sources": [
+   {
+    "document": "waste_log.csv",
+    "location": "row 2",
+    "quote": "2025-02 | metal offcuts | no | 38400 | kg | recovered"
+   },
+   {
+    "document": "waste_log.csv",
+    "location": "row 3",
+    "quote": "2025-05 | cutting fluids | yes | 2150 | kg | buried"
+   },
+   {
+    "document": "waste_log.csv",
+    "location": "row 4",
+    "quote": "2025-08 | mixed waste | no | 6900 | kg | burnt"
+   },
+   {
+    "document": "waste_log.csv",
+    "location": "row 5",
+    "quote": "2025-11 | metal offcuts | no | 41250 | kg | recovered"
+   }
+  ]
+ },
+ "b7.waste_hazardous": {
+  "status": "value",
+  "value": 2.15,
+  "sources": [
+   {
+    "document": "waste_log.csv",
+    "location": "row 2",
+    "quote": "2025-02 | metal offcuts | no | 38400 | kg | recovered"
+   },
+   {
+    "document": "waste_log.csv",
+    "location": "row 3",
+    "quote": "2025-05 | cutting fluids | yes | 2150 | kg | buried"
+   },
+   {
+    "document": "waste_log.csv",
+    "location": "row 4",
+    "quote": "2025-08 | mixed waste | no | 6900 | kg | burnt"
+   },
+   {
+    "document": "waste_log.csv",
+    "location": "row 5",
+    "quote": "2025-11 | metal offcuts | no | 41250 | kg | recovered"
+   }
+  ]
+ },
+ "b7.waste_non_hazardous": {
+  "status": "value",
+  "value": 86.55,
+  "sources": [
+   {
+    "document": "waste_log.csv",
+    "location": "row 2",
+    "quote": "2025-02 | metal offcuts | no | 38400 | kg | recovered"
+   },
+   {
+    "document": "waste_log.csv",
+    "location": "row 3",
+    "quote": "2025-05 | cutting fluids | yes | 2150 | kg | buried"
+   },
+   {
+    "document": "waste_log.csv",
+    "location": "row 4",
+    "quote": "2025-08 | mixed waste | no | 6900 | kg | burnt"
+   },
+   {
+    "document": "waste_log.csv",
+    "location": "row 5",
+    "quote": "2025-11 | metal offcuts | no | 41250 | kg | recovered"
+   }
+  ]
+ },
+ "b7.waste_diverted_pct": {
+  "status": "value",
+  "value": 89.8,
+  "sources": [
+   {
+    "document": "waste_log.csv",
+    "location": "row 2",
+    "quote": "2025-02 | metal offcuts | no | 38400 | kg | recovered"
+   },
+   {
+    "document": "waste_log.csv",
+    "location": "row 3",
+    "quote": "2025-05 | cutting fluids | yes | 2150 | kg | buried"
+   },
+   {
+    "document": "waste_log.csv",
+    "location": "row 4",
+    "quote": "2025-08 | mixed waste | no | 6900 | kg | burnt"
+   },
+   {
+    "document": "waste_log.csv",
+    "location": "row 5",
+    "quote": "2025-11 | metal offcuts | no | 41250 | kg | recovered"
+   }
+  ]
+ },
+ "b7.material_mass_flow": {
+  "status": "value",
+  "value": 2260.0,
+  "sources": [
+   {
+    "document": "how_we_work.pdf",
+    "location": "page 1",
+    "quote": "Over the year about 2,260 t of materials passed through our workshop."
+   }
+  ]
+ },
+ "b8.employees_permanent": {
+  "status": "value",
+  "value": 64.0,
+  "sources": [
+   {
+    "document": "people.xlsx",
+    "location": "People!row 2",
+    "quote": "open-ended | women | 11"
+   },
+   {
+    "document": "people.xlsx",
+    "location": "People!row 3",
+    "quote": "open-ended | men | 52"
+   },
+   {
+    "document": "people.xlsx",
+    "location": "People!row 4",
+    "quote": "open-ended | not stated | 1"
+   }
+  ]
+ },
+ "b8.employees_temporary": {
+  "status": "value",
+  "value": 6.0,
+  "sources": [
+   {
+    "document": "people.xlsx",
+    "location": "People!row 5",
+    "quote": "fixed-term | men | 6"
+   }
+  ]
+ },
+ "b8.employees_female": {
+  "status": "value",
+  "value": 11.0,
+  "sources": [
+   {
+    "document": "people.xlsx",
+    "location": "People!row 2",
+    "quote": "open-ended | women | 11"
+   }
+  ]
+ },
+ "b8.employees_male": {
+  "status": "value",
+  "value": 58.0,
+  "sources": [
+   {
+    "document": "people.xlsx",
+    "location": "People!row 3",
+    "quote": "open-ended | men | 52"
+   },
+   {
+    "document": "people.xlsx",
+    "location": "People!row 5",
+    "quote": "fixed-term | men | 6"
+   }
+  ]
+ },
+ "b8.employees_other": {
+  "status": "value",
+  "value": 1.0,
+  "sources": [
+   {
+    "document": "people.xlsx",
+    "location": "People!row 4",
+    "quote": "open-ended | not stated | 1"
+   }
+  ]
+ },
+ "b8.employees_by_country": {
+  "status": "not_applicable"
+ },
+ "b9.accidents_number": {
+  "status": "gap"
+ },
+ "b9.fatalities": {
+  "status": "value",
+  "value": 0.0,
+  "sources": [
+   {
+    "document": "people.xlsx",
+    "location": "Wellbeing!row 2",
+    "quote": "Deaths from work | 0"
+   }
+  ]
+ },
+ "b10.minimum_wage_met": {
+  "status": "value",
+  "value": true,
+  "sources": [
+   {
+    "document": "people.xlsx",
+    "location": "Wellbeing!row 4",
+    "quote": "Everyone earns at least the legal minimum | yes"
+   }
+  ]
+ },
+ "b10.gender_pay_gap_pct": {
+  "status": "value",
+  "value": 6.4,
+  "sources": [
+   {
+    "document": "people.xlsx",
+    "location": "Wellbeing!row 6",
+    "quote": "Gender pay gap (%) | 6.4"
+   }
+  ]
+ },
+ "b10.collective_bargaining_pct": {
+  "status": "value",
+  "value": 91.0,
+  "sources": [
+   {
+    "document": "people.xlsx",
+    "location": "Wellbeing!row 3",
+    "quote": "Share under a collective agreement (%) | 91"
+   }
+  ]
+ },
+ "b10.training_hours_avg": {
+  "status": "value",
+  "value": 17.0,
+  "sources": [
+   {
+    "document": "people.xlsx",
+    "location": "Wellbeing!row 5",
+    "quote": "Hours spent learning | 1190"
+   },
+   {
+    "document": "about.pdf",
+    "location": "page 1",
+    "quote": "We closed the year with a team of 70 people."
+   },
+   {
+    "document": "people.xlsx",
+    "location": "People!row 2",
+    "quote": "open-ended | women | 11"
+   },
+   {
+    "document": "people.xlsx",
+    "location": "People!row 3",
+    "quote": "open-ended | men | 52"
+   },
+   {
+    "document": "people.xlsx",
+    "location": "People!row 4",
+    "quote": "open-ended | not stated | 1"
+   },
+   {
+    "document": "people.xlsx",
+    "location": "People!row 5",
+    "quote": "fixed-term | men | 6"
+   }
+  ]
+ },
+ "b11.convictions_number": {
+  "status": "value",
+  "value": 0.0,
+  "sources": [
+   {
+    "document": "how_we_work.pdf",
+    "location": "page 1",
+    "quote": "Number of corruption or bribery convictions during 2025: 0."
+   }
+  ]
+ },
+ "b11.fines_amount": {
+  "status": "not_applicable"
+ }
+}

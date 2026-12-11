@@ -1,0 +1,709 @@
+{
+ "b1.reporting_option": {
+  "status": "value",
+  "value": "A",
+  "accepted": [
+   "Option A"
+  ],
+  "sources": [
+   {
+    "document": "over_ons.pdf",
+    "location": "page 1",
+    "quote": "Dit verslag volgt optie A."
+   }
+  ]
+ },
+ "b1.reporting_basis": {
+  "status": "value",
+  "value": "individuele",
+  "accepted": [
+   "individual",
+   "individueel",
+   "individuele"
+  ],
+  "sources": [
+   {
+    "document": "over_ons.pdf",
+    "location": "page 1",
+    "quote": "De cijfers zijn opgemaakt op individuele basis."
+   }
+  ]
+ },
+ "b1.subsidiaries": {
+  "status": "not_applicable"
+ },
+ "b1.legal_form": {
+  "status": "value",
+  "value": "CV",
+  "sources": [
+   {
+    "document": "over_ons.pdf",
+    "location": "page 1",
+    "quote": "De onderneming is ingeschreven als CV."
+   }
+  ]
+ },
+ "b1.nace_code": {
+  "status": "value",
+  "value": "18.12",
+  "sources": [
+   {
+    "document": "over_ons.pdf",
+    "location": "page 1",
+    "quote": "Onze activiteit valt onder NACE 18.12."
+   }
+  ]
+ },
+ "b1.balance_sheet_total": {
+  "status": "value",
+  "value": 1620000.0,
+  "sources": [
+   {
+    "document": "over_ons.pdf",
+    "location": "page 1",
+    "quote": "Eind 2025 bedroegen onze totale activa EUR 1.620.000."
+   }
+  ]
+ },
+ "b1.turnover": {
+  "status": "value",
+  "value": 2940800.0,
+  "sources": [
+   {
+    "document": "over_ons.pdf",
+    "location": "page 1",
+    "quote": "In 2025 haalden we EUR 2.940.800 aan inkomsten."
+   }
+  ]
+ },
+ "b1.employee_count": {
+  "status": "conflict",
+  "conflict_values": [
+   23.0,
+   26.0
+  ],
+  "sources": [
+   {
+    "document": "over_ons.pdf",
+    "location": "page 1",
+    "quote": "We sloten het jaar af met een ploeg van 26 mensen."
+   },
+   {
+    "document": "mensen.xlsx",
+    "location": "Mensen!row 2",
+    "quote": "onbepaalde duur | vrouwen | 9"
+   },
+   {
+    "document": "mensen.xlsx",
+    "location": "Mensen!row 3",
+    "quote": "onbepaalde duur | mannen | 12"
+   },
+   {
+    "document": "mensen.xlsx",
+    "location": "Mensen!row 4",
+    "quote": "bepaalde duur | vrouwen | 2"
+   }
+  ]
+ },
+ "b1.country": {
+  "status": "value",
+  "value": "België",
+  "accepted": [
+   "Belgium",
+   "België"
+  ],
+  "sources": [
+   {
+    "document": "over_ons.pdf",
+    "location": "page 1",
+    "quote": "Ons werk speelt zich vooral af in België."
+   }
+  ]
+ },
+ "b1.site_geolocation": {
+  "status": "value",
+  "value": "50.8279, 3.2647",
+  "sources": [
+   {
+    "document": "over_ons.pdf",
+    "location": "page 1",
+    "quote": "Onze gebouwen liggen op 50.8279, 3.2647."
+   }
+  ]
+ },
+ "b1.certifications": {
+  "status": "not_applicable"
+ },
+ "b2.practices": {
+  "status": "value",
+  "value": true,
+  "sources": [
+   {
+    "document": "zo_werken_we.pdf",
+    "location": "page 1",
+    "quote": "In het dagelijkse werk letten onze mensen op het milieu."
+   }
+  ]
+ },
+ "b2.policies": {
+  "status": "value",
+  "value": true,
+  "sources": [
+   {
+    "document": "zo_werken_we.pdf",
+    "location": "page 1",
+    "quote": "Onze afspraken rond duurzaamheid staan op papier."
+   }
+  ]
+ },
+ "b2.policies_public": {
+  "status": "value",
+  "value": false,
+  "sources": [
+   {
+    "document": "zo_werken_we.pdf",
+    "location": "page 1",
+    "quote": "Ze zijn enkel voor intern gebruik."
+   }
+  ]
+ },
+ "b2.future_initiatives": {
+  "status": "value",
+  "value": true,
+  "sources": [
+   {
+    "document": "zo_werken_we.pdf",
+    "location": "page 1",
+    "quote": "Enkele volgende stappen lopen al."
+   }
+  ]
+ },
+ "b2.targets": {
+  "status": "value",
+  "value": true,
+  "sources": [
+   {
+    "document": "zo_werken_we.pdf",
+    "location": "page 1",
+    "quote": "We volgen onze vooruitgang op aan de hand van streefcijfers."
+   }
+  ]
+ },
+ "b3.electricity_renewable": {
+  "status": "value",
+  "value": 177.6,
+  "sources": [
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 1",
+    "quote": "Garanties van oorsprong dekken 46.200 kWh."
+   },
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 2",
+    "quote": "Garanties van oorsprong dekken 43.800 kWh."
+   },
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 3",
+    "quote": "Garanties van oorsprong dekken 39.500 kWh."
+   },
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 4",
+    "quote": "Garanties van oorsprong dekken 48.100 kWh."
+   }
+  ]
+ },
+ "b3.electricity_non_renewable": {
+  "status": "value",
+  "value": 0.0,
+  "sources": [
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 1",
+    "quote": "U verbruikte 46.200 kWh in deze periode."
+   },
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 2",
+    "quote": "U verbruikte 43.800 kWh in deze periode."
+   },
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 3",
+    "quote": "U verbruikte 39.500 kWh in deze periode."
+   },
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 4",
+    "quote": "U verbruikte 48.100 kWh in deze periode."
+   },
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 1",
+    "quote": "Garanties van oorsprong dekken 46.200 kWh."
+   },
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 2",
+    "quote": "Garanties van oorsprong dekken 43.800 kWh."
+   },
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 3",
+    "quote": "Garanties van oorsprong dekken 39.500 kWh."
+   },
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 4",
+    "quote": "Garanties van oorsprong dekken 48.100 kWh."
+   }
+  ]
+ },
+ "b3.electricity_total": {
+  "status": "value",
+  "value": 177.6,
+  "sources": [
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 1",
+    "quote": "U verbruikte 46.200 kWh in deze periode."
+   },
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 2",
+    "quote": "U verbruikte 43.800 kWh in deze periode."
+   },
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 3",
+    "quote": "U verbruikte 39.500 kWh in deze periode."
+   },
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 4",
+    "quote": "U verbruikte 48.100 kWh in deze periode."
+   }
+  ]
+ },
+ "b3.fuels_renewable": {
+  "status": "value",
+  "value": 0.0,
+  "sources": [
+   {
+    "document": "gaslogboek.csv",
+    "location": "row 2",
+    "quote": "2025-01 | gas van het net | 31500 | kWh"
+   },
+   {
+    "document": "gaslogboek.csv",
+    "location": "row 3",
+    "quote": "2025-04 | gas van het net | 12800 | kWh"
+   },
+   {
+    "document": "gaslogboek.csv",
+    "location": "row 4",
+    "quote": "2025-10 | gas van het net | 22400 | kWh"
+   }
+  ]
+ },
+ "b3.fuels_non_renewable": {
+  "status": "value",
+  "value": 66.7,
+  "sources": [
+   {
+    "document": "gaslogboek.csv",
+    "location": "row 2",
+    "quote": "2025-01 | gas van het net | 31500 | kWh"
+   },
+   {
+    "document": "gaslogboek.csv",
+    "location": "row 3",
+    "quote": "2025-04 | gas van het net | 12800 | kWh"
+   },
+   {
+    "document": "gaslogboek.csv",
+    "location": "row 4",
+    "quote": "2025-10 | gas van het net | 22400 | kWh"
+   }
+  ]
+ },
+ "b3.fuels_total": {
+  "status": "value",
+  "value": 66.7,
+  "sources": [
+   {
+    "document": "gaslogboek.csv",
+    "location": "row 2",
+    "quote": "2025-01 | gas van het net | 31500 | kWh"
+   },
+   {
+    "document": "gaslogboek.csv",
+    "location": "row 3",
+    "quote": "2025-04 | gas van het net | 12800 | kWh"
+   },
+   {
+    "document": "gaslogboek.csv",
+    "location": "row 4",
+    "quote": "2025-10 | gas van het net | 22400 | kWh"
+   }
+  ]
+ },
+ "b3.energy_total": {
+  "status": "value",
+  "value": 244.3,
+  "sources": [
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 1",
+    "quote": "U verbruikte 46.200 kWh in deze periode."
+   },
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 2",
+    "quote": "U verbruikte 43.800 kWh in deze periode."
+   },
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 3",
+    "quote": "U verbruikte 39.500 kWh in deze periode."
+   },
+   {
+    "document": "stroomoverzichten.pdf",
+    "location": "page 4",
+    "quote": "U verbruikte 48.100 kWh in deze periode."
+   },
+   {
+    "document": "gaslogboek.csv",
+    "location": "row 2",
+    "quote": "2025-01 | gas van het net | 31500 | kWh"
+   },
+   {
+    "document": "gaslogboek.csv",
+    "location": "row 3",
+    "quote": "2025-04 | gas van het net | 12800 | kWh"
+   },
+   {
+    "document": "gaslogboek.csv",
+    "location": "row 4",
+    "quote": "2025-10 | gas van het net | 22400 | kWh"
+   }
+  ]
+ },
+ "b6.water_withdrawal": {
+  "status": "value",
+  "value": 385.0,
+  "sources": [
+   {
+    "document": "waterlogboek.csv",
+    "location": "row 2",
+    "quote": "2025-Q1 | ingenomen | 96"
+   },
+   {
+    "document": "waterlogboek.csv",
+    "location": "row 3",
+    "quote": "2025-Q2 | ingenomen | 102"
+   },
+   {
+    "document": "waterlogboek.csv",
+    "location": "row 4",
+    "quote": "2025-Q3 | ingenomen | 88"
+   },
+   {
+    "document": "waterlogboek.csv",
+    "location": "row 5",
+    "quote": "2025-Q4 | ingenomen | 99"
+   }
+  ]
+ },
+ "b6.water_consumption": {
+  "status": "not_applicable"
+ },
+ "b6.water_consumption_stress": {
+  "status": "not_applicable"
+ },
+ "b7.circular_principles": {
+  "status": "gap"
+ },
+ "b7.waste_total": {
+  "status": "value",
+  "value": 19.06,
+  "sources": [
+   {
+    "document": "afvallogboek.csv",
+    "location": "row 2",
+    "quote": "2025-02 | papiersnippers | nee | 14300 | kg | teruggewonnen"
+   },
+   {
+    "document": "afvallogboek.csv",
+    "location": "row 3",
+    "quote": "2025-06 | inktresten | ja | 410 | kg | verbrand"
+   },
+   {
+    "document": "afvallogboek.csv",
+    "location": "row 4",
+    "quote": "2025-09 | restafval | nee | 2750 | kg | verbrand"
+   },
+   {
+    "document": "afvallogboek.csv",
+    "location": "row 5",
+    "quote": "2025-12 | pallets | nee | 1600 | kg | opnieuw ingezet"
+   }
+  ]
+ },
+ "b7.waste_hazardous": {
+  "status": "value",
+  "value": 0.41,
+  "sources": [
+   {
+    "document": "afvallogboek.csv",
+    "location": "row 2",
+    "quote": "2025-02 | papiersnippers | nee | 14300 | kg | teruggewonnen"
+   },
+   {
+    "document": "afvallogboek.csv",
+    "location": "row 3",
+    "quote": "2025-06 | inktresten | ja | 410 | kg | verbrand"
+   },
+   {
+    "document": "afvallogboek.csv",
+    "location": "row 4",
+    "quote": "2025-09 | restafval | nee | 2750 | kg | verbrand"
+   },
+   {
+    "document": "afvallogboek.csv",
+    "location": "row 5",
+    "quote": "2025-12 | pallets | nee | 1600 | kg | opnieuw ingezet"
+   }
+  ]
+ },
+ "b7.waste_non_hazardous": {
+  "status": "value",
+  "value": 18.65,
+  "sources": [
+   {
+    "document": "afvallogboek.csv",
+    "location": "row 2",
+    "quote": "2025-02 | papiersnippers | nee | 14300 | kg | teruggewonnen"
+   },
+   {
+    "document": "afvallogboek.csv",
+    "location": "row 3",
+    "quote": "2025-06 | inktresten | ja | 410 | kg | verbrand"
+   },
+   {
+    "document": "afvallogboek.csv",
+    "location": "row 4",
+    "quote": "2025-09 | restafval | nee | 2750 | kg | verbrand"
+   },
+   {
+    "document": "afvallogboek.csv",
+    "location": "row 5",
+    "quote": "2025-12 | pallets | nee | 1600 | kg | opnieuw ingezet"
+   }
+  ]
+ },
+ "b7.waste_diverted_pct": {
+  "status": "value",
+  "value": 83.42,
+  "sources": [
+   {
+    "document": "afvallogboek.csv",
+    "location": "row 2",
+    "quote": "2025-02 | papiersnippers | nee | 14300 | kg | teruggewonnen"
+   },
+   {
+    "document": "afvallogboek.csv",
+    "location": "row 3",
+    "quote": "2025-06 | inktresten | ja | 410 | kg | verbrand"
+   },
+   {
+    "document": "afvallogboek.csv",
+    "location": "row 4",
+    "quote": "2025-09 | restafval | nee | 2750 | kg | verbrand"
+   },
+   {
+    "document": "afvallogboek.csv",
+    "location": "row 5",
+    "quote": "2025-12 | pallets | nee | 1600 | kg | opnieuw ingezet"
+   }
+  ]
+ },
+ "b7.material_mass_flow": {
+  "status": "gap"
+ },
+ "b8.employees_permanent": {
+  "status": "value",
+  "value": 21.0,
+  "sources": [
+   {
+    "document": "mensen.xlsx",
+    "location": "Mensen!row 2",
+    "quote": "onbepaalde duur | vrouwen | 9"
+   },
+   {
+    "document": "mensen.xlsx",
+    "location": "Mensen!row 3",
+    "quote": "onbepaalde duur | mannen | 12"
+   }
+  ]
+ },
+ "b8.employees_temporary": {
+  "status": "value",
+  "value": 2.0,
+  "sources": [
+   {
+    "document": "mensen.xlsx",
+    "location": "Mensen!row 4",
+    "quote": "bepaalde duur | vrouwen | 2"
+   }
+  ]
+ },
+ "b8.employees_female": {
+  "status": "value",
+  "value": 11.0,
+  "sources": [
+   {
+    "document": "mensen.xlsx",
+    "location": "Mensen!row 2",
+    "quote": "onbepaalde duur | vrouwen | 9"
+   },
+   {
+    "document": "mensen.xlsx",
+    "location": "Mensen!row 4",
+    "quote": "bepaalde duur | vrouwen | 2"
+   }
+  ]
+ },
+ "b8.employees_male": {
+  "status": "value",
+  "value": 12.0,
+  "sources": [
+   {
+    "document": "mensen.xlsx",
+    "location": "Mensen!row 3",
+    "quote": "onbepaalde duur | mannen | 12"
+   }
+  ]
+ },
+ "b8.employees_other": {
+  "status": "value",
+  "value": 0.0,
+  "sources": [
+   {
+    "document": "mensen.xlsx",
+    "location": "Mensen!row 2",
+    "quote": "onbepaalde duur | vrouwen | 9"
+   },
+   {
+    "document": "mensen.xlsx",
+    "location": "Mensen!row 3",
+    "quote": "onbepaalde duur | mannen | 12"
+   },
+   {
+    "document": "mensen.xlsx",
+    "location": "Mensen!row 4",
+    "quote": "bepaalde duur | vrouwen | 2"
+   }
+  ]
+ },
+ "b8.employees_by_country": {
+  "status": "not_applicable"
+ },
+ "b9.accidents_number": {
+  "status": "value",
+  "value": 0.0,
+  "sources": [
+   {
+    "document": "mensen.xlsx",
+    "location": "Welzijn!row 2",
+    "quote": "Letsels op het werk die geteld worden | 0"
+   }
+  ]
+ },
+ "b9.fatalities": {
+  "status": "value",
+  "value": 0.0,
+  "sources": [
+   {
+    "document": "mensen.xlsx",
+    "location": "Welzijn!row 3",
+    "quote": "Overlijdens door het werk | 0"
+   }
+  ]
+ },
+ "b10.minimum_wage_met": {
+  "status": "value",
+  "value": true,
+  "sources": [
+   {
+    "document": "mensen.xlsx",
+    "location": "Welzijn!row 5",
+    "quote": "Iedereen verdient minstens het wettelijk minimum | ja"
+   }
+  ]
+ },
+ "b10.gender_pay_gap_pct": {
+  "status": "not_applicable"
+ },
+ "b10.collective_bargaining_pct": {
+  "status": "value",
+  "value": 100.0,
+  "sources": [
+   {
+    "document": "mensen.xlsx",
+    "location": "Welzijn!row 4",
+    "quote": "Aandeel onder een cao (%) | 100"
+   }
+  ]
+ },
+ "b10.training_hours_avg": {
+  "status": "conflict",
+  "conflict_values": [
+   9.0,
+   7.96
+  ],
+  "sources": [
+   {
+    "document": "mensen.xlsx",
+    "location": "Welzijn!row 6",
+    "quote": "Uren bijscholing | 207"
+   },
+   {
+    "document": "over_ons.pdf",
+    "location": "page 1",
+    "quote": "We sloten het jaar af met een ploeg van 26 mensen."
+   },
+   {
+    "document": "mensen.xlsx",
+    "location": "Mensen!row 2",
+    "quote": "onbepaalde duur | vrouwen | 9"
+   },
+   {
+    "document": "mensen.xlsx",
+    "location": "Mensen!row 3",
+    "quote": "onbepaalde duur | mannen | 12"
+   },
+   {
+    "document": "mensen.xlsx",
+    "location": "Mensen!row 4",
+    "quote": "bepaalde duur | vrouwen | 2"
+   }
+  ]
+ },
+ "b11.convictions_number": {
+  "status": "value",
+  "value": 0.0,
+  "sources": [
+   {
+    "document": "zo_werken_we.pdf",
+    "location": "page 1",
+    "quote": "Aantal veroordelingen voor omkoping of corruptie in 2025: 0."
+   }
+  ]
+ },
+ "b11.fines_amount": {
+  "status": "not_applicable"
+ }
+}

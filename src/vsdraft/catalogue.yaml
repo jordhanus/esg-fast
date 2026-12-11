@@ -1,0 +1,57 @@
+# Basic Module datapoints. `paragraph` refers to Annex I of Delegated Regulation (EU) 2026/1560.
+# The standard names no unit for water; m3 is this repository's choice.
+# Deliberately left out of the listed disclosures:
+#   27(a)  the statement of compliance, written by the company
+#   27(b)  the list of omitted disclosures, a choice of the company
+#   27(e)(vi)  location of significant assets (only the country is covered)
+#   29(b)  separate environmental, social or governance policies
+#   38     the description of how circular principles are applied (only whether)
+- {id: b1.reporting_option, disclosure: B1, paragraph: 27, label: "Reporting option (A: basic only, B: basic and comprehensive)", type: text}
+- {id: b1.reporting_basis, disclosure: B1, paragraph: 27, label: "Individual or consolidated basis", type: text}
+- {id: b1.subsidiaries, disclosure: B1, paragraph: 27, label: "Subsidiaries covered, with registered address", type: text, condition: "consolidated report"}
+- {id: b1.legal_form, disclosure: B1, paragraph: 27, label: "Legal form", type: text}
+- {id: b1.nace_code, disclosure: B1, paragraph: 27, label: "NACE sector classification code", type: text}
+- {id: b1.balance_sheet_total, disclosure: B1, paragraph: 27, label: "Balance sheet total", type: number, unit: "EUR"}
+- {id: b1.turnover, disclosure: B1, paragraph: 27, label: "Turnover", type: number, unit: "EUR"}
+- {id: b1.employee_count, disclosure: B1, paragraph: 27, label: "Number of employees", type: number, unit: "headcount"}
+- {id: b1.country, disclosure: B1, paragraph: 27, label: "Country of primary operations", type: text}
+- {id: b1.site_geolocation, disclosure: B1, paragraph: 27, label: "Geolocation of sites", type: text}
+- {id: b1.certifications, disclosure: B1, paragraph: 28, label: "Sustainability certifications or labels", type: text, condition: "a certification or label was obtained"}
+- {id: b2.practices, disclosure: B2, paragraph: 29, label: "Has sustainability practices", type: boolean}
+- {id: b2.policies, disclosure: B2, paragraph: 29, label: "Has sustainability policies", type: boolean}
+- {id: b2.policies_public, disclosure: B2, paragraph: 29, label: "Policies are publicly available", type: boolean, condition: "there are policies"}
+- {id: b2.future_initiatives, disclosure: B2, paragraph: 29, label: "Has future initiatives or plans", type: boolean}
+- {id: b2.targets, disclosure: B2, paragraph: 29, label: "Has targets to monitor the policies", type: boolean}
+- {id: b3.electricity_renewable, disclosure: B3, paragraph: 32, label: "Electricity consumption, renewable", type: number, unit: "MWh", calculated: true, voluntary_if_small: true}
+- {id: b3.electricity_non_renewable, disclosure: B3, paragraph: 32, label: "Electricity consumption, non-renewable", type: number, unit: "MWh", calculated: true, voluntary_if_small: true}
+- {id: b3.electricity_total, disclosure: B3, paragraph: 32, label: "Electricity consumption, total", type: number, unit: "MWh", calculated: true, voluntary_if_small: true}
+- {id: b3.fuels_renewable, disclosure: B3, paragraph: 32, label: "Fuel consumption, renewable", type: number, unit: "MWh", calculated: true, voluntary_if_small: true}
+- {id: b3.fuels_non_renewable, disclosure: B3, paragraph: 32, label: "Fuel consumption, non-renewable", type: number, unit: "MWh", calculated: true, voluntary_if_small: true}
+- {id: b3.fuels_total, disclosure: B3, paragraph: 32, label: "Fuel consumption, total", type: number, unit: "MWh", calculated: true, voluntary_if_small: true}
+- {id: b3.energy_total, disclosure: B3, paragraph: 32, label: "Total energy consumption", type: number, unit: "MWh", calculated: true, voluntary_if_small: true}
+- {id: b3.scope1_emissions, disclosure: B3, paragraph: 33, label: "Gross Scope 1 GHG emissions", type: number, unit: "tCO2eq", calculated: true, deferred: true, voluntary_if_small: true}
+- {id: b3.scope2_location_emissions, disclosure: B3, paragraph: 33, label: "Location-based Scope 2 GHG emissions", type: number, unit: "tCO2eq", calculated: true, deferred: true, voluntary_if_small: true}
+- {id: b6.water_withdrawal, disclosure: B6, paragraph: 36, label: "Total water withdrawal", type: number, unit: "m3", calculated: true, voluntary_if_small: true}
+- {id: b6.water_consumption, disclosure: B6, paragraph: 37, label: "Water consumption", type: number, unit: "m3", calculated: true, condition: "production processes consume significant water", voluntary_if_small: true}
+- {id: b6.water_consumption_stress, disclosure: B6, paragraph: 37, label: "Water consumed at sites in water-stressed areas", type: number, unit: "m3", condition: "production processes consume significant water", voluntary_if_small: true}
+- {id: b7.circular_principles, disclosure: B7, paragraph: 38, label: "Applies circular economy principles", type: boolean, voluntary_if_small: true}
+- {id: b7.waste_total, disclosure: B7, paragraph: 39, label: "Total waste generated", type: number, unit: "t", calculated: true, voluntary_if_small: true}
+- {id: b7.waste_hazardous, disclosure: B7, paragraph: 39, label: "Hazardous waste", type: number, unit: "t", calculated: true, voluntary_if_small: true}
+- {id: b7.waste_non_hazardous, disclosure: B7, paragraph: 39, label: "Non-hazardous waste", type: number, unit: "t", calculated: true, voluntary_if_small: true}
+- {id: b7.waste_diverted_pct, disclosure: B7, paragraph: 39, label: "Waste diverted to recycling or reuse", type: number, unit: "%", calculated: true, voluntary_if_small: true}
+- {id: b7.material_mass_flow, disclosure: B7, paragraph: 39, label: "Annual mass-flow of relevant materials", type: number, unit: "t", condition: "sector with significant material flows", voluntary_if_small: true}
+- {id: b8.employees_permanent, disclosure: B8, paragraph: 40, label: "Employees with a permanent contract", type: number, unit: "headcount", calculated: true}
+- {id: b8.employees_temporary, disclosure: B8, paragraph: 40, label: "Employees with a temporary contract", type: number, unit: "headcount", calculated: true}
+- {id: b8.employees_female, disclosure: B8, paragraph: 40, label: "Female employees", type: number, unit: "headcount", calculated: true}
+- {id: b8.employees_male, disclosure: B8, paragraph: 40, label: "Male employees", type: number, unit: "headcount", calculated: true}
+- {id: b8.employees_other, disclosure: B8, paragraph: 40, label: "Employees of other or unreported gender", type: number, unit: "headcount", calculated: true}
+- {id: b8.employees_by_country, disclosure: B8, paragraph: 40, label: "Employees by country of contract", type: text, condition: "operates in more than one country"}
+- {id: b9.accidents_number, disclosure: B9, paragraph: 41, label: "Recordable work-related accidents", type: number, unit: "count"}
+- {id: b9.accident_rate, disclosure: B9, paragraph: 41, label: "Rate of recordable work-related accidents", type: number, unit: "rate", calculated: true, deferred: true}
+- {id: b9.fatalities, disclosure: B9, paragraph: 41, label: "Work-related fatalities", type: number, unit: "count"}
+- {id: b10.minimum_wage_met, disclosure: B10, paragraph: 42, label: "Pay is at or above the applicable minimum wage", type: boolean}
+- {id: b10.gender_pay_gap_pct, disclosure: B10, paragraph: 42, label: "Gender pay gap", type: number, unit: "%", condition: "already required by law to report it"}
+- {id: b10.collective_bargaining_pct, disclosure: B10, paragraph: 42, label: "Employees covered by collective bargaining", type: number, unit: "%"}
+- {id: b10.training_hours_avg, disclosure: B10, paragraph: 42, label: "Average annual training hours per employee", type: number, unit: "hours", calculated: true}
+- {id: b11.convictions_number, disclosure: B11, paragraph: 43, label: "Convictions for corruption or bribery", type: number, unit: "count", condition: "convictions or fines in the period"}
+- {id: b11.fines_amount, disclosure: B11, paragraph: 43, label: "Fines for corruption or bribery", type: number, unit: "EUR", condition: "convictions or fines in the period"}

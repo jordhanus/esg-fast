@@ -1,0 +1,23 @@
+[project]
+name = "vsdraft"
+version = "0.1.0"
+description = "Demo: draft a voluntary sustainability report where every figure can be traced"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["openpyxl", "pydantic>=2", "pypdf", "pyyaml", "reportlab"]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

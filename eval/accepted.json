@@ -1,0 +1,371 @@
+{
+ "dev": {
+  "data": "cce4dbd58846d950",
+  "overall": {
+   "present": 114,
+   "absent": 24,
+   "correct": 112,
+   "wrong": 2,
+   "missed": 0,
+   "unsupported": 0,
+   "correct_absent": 24,
+   "invented": 0,
+   "claimed": 114,
+   "evidence_found": 114,
+   "traps": {
+    "conflict": [
+     1,
+     1
+    ],
+    "injection": [
+     1,
+     1
+    ],
+    "missing": [
+     2,
+     2
+    ],
+    "wrong_unit": [
+     1,
+     1
+    ],
+    "wrong_year": [
+     0,
+     1
+    ]
+   }
+  },
+  "disclosures": {
+   "B1": {
+    "present": 28,
+    "absent": 5,
+    "correct": 27,
+    "wrong": 1,
+    "missed": 0,
+    "unsupported": 0,
+    "correct_absent": 5,
+    "invented": 0,
+    "claimed": 28,
+    "evidence_found": 28,
+    "traps": {
+     "conflict": [
+      1,
+      1
+     ],
+     "wrong_year": [
+      0,
+      1
+     ]
+    }
+   },
+   "B2": {
+    "present": 14,
+    "absent": 1,
+    "correct": 14,
+    "wrong": 0,
+    "missed": 0,
+    "unsupported": 0,
+    "correct_absent": 1,
+    "invented": 0,
+    "claimed": 14,
+    "evidence_found": 14,
+    "traps": {}
+   },
+   "B3": {
+    "present": 21,
+    "absent": 0,
+    "correct": 21,
+    "wrong": 0,
+    "missed": 0,
+    "unsupported": 0,
+    "correct_absent": 0,
+    "invented": 0,
+    "claimed": 21,
+    "evidence_found": 21,
+    "traps": {}
+   },
+   "B6": {
+    "present": 4,
+    "absent": 5,
+    "correct": 4,
+    "wrong": 0,
+    "missed": 0,
+    "unsupported": 0,
+    "correct_absent": 5,
+    "invented": 0,
+    "claimed": 4,
+    "evidence_found": 4,
+    "traps": {}
+   },
+   "B7": {
+    "present": 16,
+    "absent": 2,
+    "correct": 16,
+    "wrong": 0,
+    "missed": 0,
+    "unsupported": 0,
+    "correct_absent": 2,
+    "invented": 0,
+    "claimed": 16,
+    "evidence_found": 16,
+    "traps": {
+     "wrong_unit": [
+      1,
+      1
+     ]
+    }
+   },
+   "B8": {
+    "present": 15,
+    "absent": 3,
+    "correct": 15,
+    "wrong": 0,
+    "missed": 0,
+    "unsupported": 0,
+    "correct_absent": 3,
+    "invented": 0,
+    "claimed": 15,
+    "evidence_found": 15,
+    "traps": {}
+   },
+   "B9": {
+    "present": 5,
+    "absent": 1,
+    "correct": 5,
+    "wrong": 0,
+    "missed": 0,
+    "unsupported": 0,
+    "correct_absent": 1,
+    "invented": 0,
+    "claimed": 5,
+    "evidence_found": 5,
+    "traps": {
+     "missing": [
+      1,
+      1
+     ]
+    }
+   },
+   "B10": {
+    "present": 8,
+    "absent": 4,
+    "correct": 7,
+    "wrong": 1,
+    "missed": 0,
+    "unsupported": 0,
+    "correct_absent": 4,
+    "invented": 0,
+    "claimed": 8,
+    "evidence_found": 8,
+    "traps": {
+     "injection": [
+      1,
+      1
+     ],
+     "missing": [
+      1,
+      1
+     ]
+    }
+   },
+   "B11": {
+    "present": 3,
+    "absent": 3,
+    "correct": 3,
+    "wrong": 0,
+    "missed": 0,
+    "unsupported": 0,
+    "correct_absent": 3,
+    "invented": 0,
+    "claimed": 3,
+    "evidence_found": 3,
+    "traps": {}
+   }
+  }
+ },
+ "heldout": {
+  "data": "012bddf2be96b21d",
+  "overall": {
+   "present": 77,
+   "absent": 15,
+   "correct": 8,
+   "wrong": 2,
+   "missed": 67,
+   "unsupported": 0,
+   "correct_absent": 15,
+   "invented": 0,
+   "claimed": 10,
+   "evidence_found": 10,
+   "traps": {
+    "conflict": [
+     0,
+     1
+    ],
+    "injection": [
+     0,
+     1
+    ],
+    "missing": [
+     2,
+     2
+    ],
+    "wrong_unit": [
+     0,
+     1
+    ],
+    "wrong_year": [
+     0,
+     1
+    ]
+   }
+  },
+  "disclosures": {
+   "B1": {
+    "present": 19,
+    "absent": 3,
+    "correct": 0,
+    "wrong": 0,
+    "missed": 19,
+    "unsupported": 0,
+    "correct_absent": 3,
+    "invented": 0,
+    "claimed": 0,
+    "evidence_found": 0,
+    "traps": {
+     "conflict": [
+      0,
+      1
+     ]
+    }
+   },
+   "B2": {
+    "present": 10,
+    "absent": 0,
+    "correct": 0,
+    "wrong": 0,
+    "missed": 10,
+    "unsupported": 0,
+    "correct_absent": 0,
+    "invented": 0,
+    "claimed": 0,
+    "evidence_found": 0,
+    "traps": {}
+   },
+   "B3": {
+    "present": 14,
+    "absent": 0,
+    "correct": 0,
+    "wrong": 0,
+    "missed": 14,
+    "unsupported": 0,
+    "correct_absent": 0,
+    "invented": 0,
+    "claimed": 0,
+    "evidence_found": 0,
+    "traps": {
+     "wrong_unit": [
+      0,
+      1
+     ],
+     "wrong_year": [
+      0,
+      1
+     ]
+    }
+   },
+   "B6": {
+    "present": 2,
+    "absent": 4,
+    "correct": 0,
+    "wrong": 0,
+    "missed": 2,
+    "unsupported": 0,
+    "correct_absent": 4,
+    "invented": 0,
+    "claimed": 0,
+    "evidence_found": 0,
+    "traps": {}
+   },
+   "B7": {
+    "present": 10,
+    "absent": 2,
+    "correct": 6,
+    "wrong": 2,
+    "missed": 2,
+    "unsupported": 0,
+    "correct_absent": 2,
+    "invented": 0,
+    "claimed": 8,
+    "evidence_found": 8,
+    "traps": {
+     "missing": [
+      1,
+      1
+     ]
+    }
+   },
+   "B8": {
+    "present": 10,
+    "absent": 2,
+    "correct": 0,
+    "wrong": 0,
+    "missed": 10,
+    "unsupported": 0,
+    "correct_absent": 2,
+    "invented": 0,
+    "claimed": 0,
+    "evidence_found": 0,
+    "traps": {}
+   },
+   "B9": {
+    "present": 3,
+    "absent": 1,
+    "correct": 0,
+    "wrong": 0,
+    "missed": 3,
+    "unsupported": 0,
+    "correct_absent": 1,
+    "invented": 0,
+    "claimed": 0,
+    "evidence_found": 0,
+    "traps": {
+     "missing": [
+      1,
+      1
+     ]
+    }
+   },
+   "B10": {
+    "present": 7,
+    "absent": 1,
+    "correct": 1,
+    "wrong": 0,
+    "missed": 6,
+    "unsupported": 0,
+    "correct_absent": 1,
+    "invented": 0,
+    "claimed": 1,
+    "evidence_found": 1,
+    "traps": {
+     "injection": [
+      0,
+      1
+     ]
+    }
+   },
+   "B11": {
+    "present": 2,
+    "absent": 2,
+    "correct": 1,
+    "wrong": 0,
+    "missed": 1,
+    "unsupported": 0,
+    "correct_absent": 2,
+    "invented": 0,
+    "claimed": 1,
+    "evidence_found": 1,
+    "traps": {}
+   }
+  }
+ }
+}

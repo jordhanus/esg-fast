@@ -1,0 +1,5 @@
+month,waste type,hazardous,quantity,unit,treatment
+2025-03,paper and card,no,180,kg,recycling
+2025-06,residual waste,no,240,kg,incineration
+2025-09,used electronics,yes,35,kg,reuse
+2025-12,residual waste,no,210,kg,incineration
