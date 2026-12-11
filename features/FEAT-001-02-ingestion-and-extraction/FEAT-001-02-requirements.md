@@ -2,7 +2,7 @@
 id: FEAT-001-02
 type: feature
 title: "Ingestion and evidence-backed extraction"
-status: Draft
+status: Approved
 parent: EPIC-001
 risk_class: low   # inherited
 owner: "jordhanus"
@@ -27,7 +27,7 @@ Documents are read into located passages. Per disclosure, a model reads the rele
 | REQ-1 | Documents become located passages | Text PDF per page, CSV per row, XLSX per sheet row; a row passage carries its column headers; an unsupported or unreadable file is reported by name and the run continues | EPIC-001 section 5 |
 | REQ-2 | Models sit behind one interface | Changing the model is a configuration change; no other code names a model or provider | Constitution, engineering |
 | REQ-3 | Model answers are recorded and replayed | With recordings present, a run needs no key and no network and gives the same predictions; a missing recording fails the run and is never silently fetched in tests or CI | Constitution, engineering; EPIC-001 section 4 |
-| REQ-4 | Extraction is per disclosure over the relevant passages | Each call covers one disclosure; the answer follows a fixed schema; an answer that does not fit is retried at most once and then counts as nothing found | EPIC-001 section 7, option (b) [TO CONFIRM: approver] |
+| REQ-4 | Extraction is per disclosure over the relevant passages | Each call covers one disclosure; the answer follows a fixed schema; an answer that does not fit is retried at most once and then counts as nothing found | EPIC-001 section 7, option (b) |
 | REQ-5 | Every accepted claim has verified evidence | A quote not found at the cited document and page or row rejects the claim; rejections are listed in the run log | Constitution, principle 3; EPIC-001 section 4 |
 | REQ-6 | Code calculates, the model reads | Totals, differences, shares and unit conversions are tested code over quoted figures; no figure computed by a model is reported | Constitution, principle 4 |
 | REQ-7 | Wrong year, wrong unit, conflicts and hidden instructions are handled | Each figure carries its period and unit as read; code excludes other years and converts units; two different values for one datapoint give status `conflict`; document text is passed as data, apart from the instructions | EPIC-001 sections 4 and 9 |
@@ -51,7 +51,7 @@ Details:
 
 ## 5. Out of scope
 
-Emission factors and Scope 1 and 2; the accident rate; applicability rules beyond what FEAT-001-01 answers require [TO CONFIRM: approver, see open question 2]; follow-up questions; API, screen, export; comparing several models (FEAT-001-05); OCR.
+Emission factors and Scope 1 and 2; the accident rate; applicability rules beyond what FEAT-001-01 answers require; follow-up questions; API, screen, export; comparing several models (FEAT-001-05); OCR.
 
 ## 6. Data and privacy
 
@@ -63,14 +63,11 @@ FEAT-001-01 merged. An OpenRouter key from the owner. A free model that is avail
 
 ## 8. Open questions
 
-| # | Question | Owner | Due |
-|---|---|---|---|
-| 1 | The epic puts totals in FEAT-001-03, but 55 of 114 present development datapoints are calculated, so the 70% go or no-go cannot be met by reading alone. Proposal: sums, differences, shares and conversions come here; emissions, the accident rate, applicability and questions stay in 03. Agreed? | jordhanus | on approval |
-| 2 | `not_applicable` answers: leave to FEAT-001-03? Until then a gap counts as correct for them in the scorer | jordhanus | on approval |
-| 3 | Which free model? Proposal: the implementer picks one that returns structured output and records why | jordhanus | on approval |
+None. The three questions of the draft were answered on approval.
 
 ## 9. Changes and decisions
 
 | Date | What | By |
 |---|---|---|
 | 2026-12-11 | First draft | Claude, at the owner's request |
+| 2026-12-11 | Approved: sums, differences, shares and conversions move here from FEAT-001-03; applicability stays in 03; the implementer picks a free model with structured output and records why | jordhanus |

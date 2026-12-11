@@ -2,7 +2,7 @@
 id: VALIDATION-FEAT-001-02
 type: validation
 parent: FEAT-001-02
-status: Draft
+status: Approved
 ---
 
 # Validation: ingestion and evidence-backed extraction
