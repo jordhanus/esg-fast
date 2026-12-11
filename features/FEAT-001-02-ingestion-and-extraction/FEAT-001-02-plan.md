@@ -2,7 +2,7 @@
 id: PLAN-FEAT-001-02
 type: plan
 parent: FEAT-001-02
-status: Approved
+status: Review
 ---
 
 # Plan: ingestion and evidence-backed extraction

@@ -1,0 +1,7 @@
+{
+ "text": "{\"claims\": [{\"amount\": null, \"contract\": null, \"document\": \"people.xlsx\", \"flag\": true, \"gender\": null, \"hazardous\": null, \"location\": \"Wellbeing!row 4\", \"measure\": \"b10.minimum_wage_met\", \"quote\": \"Everyone earns at least the legal minimum | yes\", \"renewable\": null, \"text\": null, \"treatment\": null, \"unit\": null, \"year\": null}, {\"amount\": \"6.4\", \"contract\": null, \"document\": \"people.xlsx\", \"flag\": null, \"gender\": null, \"hazardous\": null, \"location\": \"Wellbeing!row 6\", \"measure\": \"b10.gender_pay_gap_pct\", \"quote\": \"Gender pay gap (%) | 6.4\", \"renewable\": null, \"text\": null, \"treatment\": null, \"unit\": \"%\", \"year\": null}, {\"amount\": \"91\", \"contract\": null, \"document\": \"people.xlsx\", \"flag\": null, \"gender\": null, \"hazardous\": null, \"location\": \"Wellbeing!row 3\", \"measure\": \"b10.collective_bargaining_pct\", \"quote\": \"Share under a collective agreement (%) | 91\", \"renewable\": null, \"text\": null, \"treatment\": null, \"unit\": \"%\", \"year\": null}, {\"amount\": \"1190\", \"contract\": null, \"document\": \"people.xlsx\", \"flag\": null, \"gender\": null, \"hazardous\": null, \"location\": \"Wellbeing!row 5\", \"measure\": \"item.training_hours\", \"quote\": \"Hours spent learning | 1190\", \"renewable\": null, \"text\": null, \"treatment\": null, \"unit\": \"hours\", \"year\": null}]}",
+ "prompt_tokens": 547,
+ "completion_tokens": 4960,
+ "cost_usd": 0.0,
+ "seconds": 15.9
+}

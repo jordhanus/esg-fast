@@ -2,7 +2,7 @@
 id: VALIDATION-FEAT-001-02
 type: validation
 parent: FEAT-001-02
-status: Approved
+status: Review
 ---
 
 # Validation: ingestion and evidence-backed extraction
@@ -41,12 +41,19 @@ All tests pass, a fresh-context review is done, results are filled in, and the a
 
 ## 6. Results
 
-Run on 2026-12-11, locally, after steps 1 to 6.
+Run on 2026-12-11, locally.
 
 | Test | Result |
 |---|---|
-| TEST-1 to TEST-9 | Pass |
-| TEST-10 | **Open: approver.** `eval/reports/pilot.md` says go: 114 of 114 present development datapoints correct per disclosure, 113 with one prompt, 112 with the rules |
-| TEST-11 | Partly: a recording that no longer matches fails the tests. The score gate is step 7 |
+| TEST-1 | Pass. Headers are the first row of each table and go into the prompt with its rows, not into each passage |
+| TEST-2 to TEST-9 | Pass |
+| TEST-10 | Pass: the approver decided go. Pilot in `eval/reports/pilot.md` |
+| TEST-11 | Pass: a raised accepted score fails the gate, and a changed prompt has no recording and fails |
 
-Steps 7 (held-out run, accepted scores, CI gate) and the fresh-context review are not done.
+Held-out, one run after the freeze (commit `6e0a3d2`): 74 of 77 present datapoints correct, 2 wrong, 1 missed, 0 invented of 15 absent, every trap caught, evidence found for 76 of 76 claims. The rules scored 8 of 77. Details and limits in `eval/reports/model.md`. The misses were not inspected and nothing was tuned on them.
+
+The two wrong values carry evidence that is really in the document. A quote check does not show that a value is right.
+
+### Review with fresh context
+
+Done before the freeze, without access to held-out data. It found, among other things, that a cut-off quote could turn 1,000,000 into 1, that a unit or year contradicting the line was accepted, that totals could be partial or doubled, and that semicolon CSV files were misread. These were fixed with tests. What remains is listed in ADR 0002.

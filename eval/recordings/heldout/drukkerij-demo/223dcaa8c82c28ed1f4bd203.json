@@ -1,0 +1,7 @@
+{
+ "text": "{\"claims\": [{\"amount\": \"0\", \"contract\": null, \"document\": \"mensen.xlsx\", \"flag\": null, \"gender\": null, \"hazardous\": null, \"location\": \"Welzijn!row 2\", \"measure\": \"b9.accidents_number\", \"quote\": \"Letsels op het werk die geteld worden | 0\", \"renewable\": null, \"text\": null, \"treatment\": null, \"unit\": null, \"year\": null}, {\"amount\": \"0\", \"contract\": null, \"document\": \"mensen.xlsx\", \"flag\": null, \"gender\": null, \"hazardous\": null, \"location\": \"Welzijn!row 3\", \"measure\": \"b9.fatalities\", \"quote\": \"Overlijdens door het werk | 0\", \"renewable\": null, \"text\": null, \"treatment\": null, \"unit\": null, \"year\": null}]}",
+ "prompt_tokens": 1331,
+ "completion_tokens": 2057,
+ "cost_usd": 0.0,
+ "seconds": 8.7
+}

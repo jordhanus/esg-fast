@@ -2,7 +2,7 @@
 id: FEAT-001-02
 type: feature
 title: "Ingestion and evidence-backed extraction"
-status: Approved
+status: Review
 parent: EPIC-001
 risk_class: low   # inherited
 owner: "jordhanus"
@@ -71,3 +71,4 @@ None. The three questions of the draft were answered on approval.
 |---|---|---|
 | 2026-12-11 | First draft | Claude, at the owner's request |
 | 2026-12-11 | Approved: sums, differences, shares and conversions move here from FEAT-001-03; applicability stays in 03; the implementer picks a free model with structured output and records why | jordhanus |
+| 2026-12-11 | Go on the pilot result; review, held-out run and push approved | jordhanus |

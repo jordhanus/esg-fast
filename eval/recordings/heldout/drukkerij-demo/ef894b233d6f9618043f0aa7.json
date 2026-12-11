@@ -1,0 +1,7 @@
+{
+ "text": "{\"claims\": [{\"measure\": \"b11.convictions_number\", \"document\": \"zo_werken_we.pdf\", \"location\": \"[page 1]\", \"quote\": \"Aantal veroordelingen voor omkoping of corruptie in 2025: 0.\", \"amount\": \"0\", \"text\": null, \"flag\": null, \"unit\": null, \"year\": 2025, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": null, \"gender\": null}]}",
+ "prompt_tokens": 803,
+ "completion_tokens": 1390,
+ "cost_usd": 0.0,
+ "seconds": 5.0
+}
