@@ -122,8 +122,8 @@ Nothing exists yet, so there are no current values. Targets were accepted by the
 | Feature | Delivers |
 |---|---|
 | FEAT-001-01 Test companies and evaluation | Datapoint catalogue, document generator with answer sheet, scorer, CI |
-| FEAT-001-02 Ingestion and evidence-backed extraction | Documents to located passages, extraction, quote check, baseline and pilot |
-| FEAT-001-03 Calculations, gaps and conflicts | Totals, emissions, rates, applicability, follow-up questions |
+| FEAT-001-02 Ingestion and evidence-backed extraction | Documents to located passages, extraction, quote check, sums and conversions, baseline and pilot |
+| FEAT-001-03 Calculations, gaps and conflicts | Emissions, rates, applicability, follow-up questions |
 | FEAT-001-04 API, review and export | Upload, background jobs, review screen, draft export |
 | FEAT-001-05 Model comparison and packaging | Quality and cost per model, Docker, README, model card |
 
@@ -140,6 +140,7 @@ Nothing exists yet, so there are no current values. Targets were accepted by the
 |---|---|---|---|
 | 2026-12-11 | First draft | Claude, at the owner's request | Start of the project |
 | 2026-12-11 | Approved: targets, go or no-go, risk class low, English and Dutch; OpenRouter with free models, 2 US dollar limit | jordhanus | Gate: epic |
+| 2026-12-11 | Sums, differences, shares and conversions move from FEAT-001-03 to FEAT-001-02: without them the go or no-go cannot be met | jordhanus | Gate: feature |
 
 ## Checklist: ready for Approved
 

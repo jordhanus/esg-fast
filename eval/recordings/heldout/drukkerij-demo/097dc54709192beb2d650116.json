@@ -1,0 +1,7 @@
+{
+ "text": "{\"claims\": [{\"measure\": \"item.waste\", \"document\": \"afvallogboek.csv\", \"location\": \"row 2\", \"quote\": \"2025-02 | papiersnippers | nee | 14300 | kg | teruggewonnen\", \"amount\": \"14300\", \"text\": null, \"flag\": null, \"unit\": \"kg\", \"year\": 2025, \"renewable\": null, \"hazardous\": false, \"treatment\": \"recycling\", \"contract\": null, \"gender\": null}, {\"measure\": \"item.waste\", \"document\": \"afvallogboek.csv\", \"location\": \"row 3\", \"quote\": \"2025-06 | inktresten | ja | 410 | kg | verbrand\", \"amount\": \"410\", \"text\": null, \"flag\": null, \"unit\": \"kg\", \"year\": 2025, \"renewable\": null, \"hazardous\": true, \"treatment\": \"incineration\", \"contract\": null, \"gender\": null}, {\"measure\": \"item.waste\", \"document\": \"afvallogboek.csv\", \"location\": \"row 4\", \"quote\": \"2025-09 | restafval | nee | 2750 | kg | verbrand\", \"amount\": \"2750\", \"text\": null, \"flag\": null, \"unit\": \"kg\", \"year\": 2025, \"renewable\": null, \"hazardous\": false, \"treatment\": \"incineration\", \"contract\": null, \"gender\": null}, {\"measure\": \"item.waste\", \"document\": \"afvallogboek.csv\", \"location\": \"row 5\", \"quote\": \"2025-12 | pallets | nee | 1600 | kg | opnieuw ingezet\", \"amount\": \"1600\", \"text\": null, \"flag\": null, \"unit\": \"kg\", \"year\": 2025, \"renewable\": null, \"hazardous\": false, \"treatment\": \"reuse\", \"contract\": null, \"gender\": null}]}",
+ "prompt_tokens": 847,
+ "completion_tokens": 2669,
+ "cost_usd": 0.0,
+ "seconds": 9.3
+}

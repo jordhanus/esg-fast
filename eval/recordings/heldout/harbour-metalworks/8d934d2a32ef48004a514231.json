@@ -1,0 +1,7 @@
+{
+ "text": "{\"claims\": [{\"measure\": \"b11.convictions_number\", \"document\": \"how_we_work.pdf\", \"location\": \"page 1\", \"quote\": \"Number of corruption or bribery convictions during 2025: 0.\", \"amount\": \"0\", \"text\": null, \"flag\": null, \"unit\": null, \"year\": 2025, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": null, \"gender\": null}]}",
+ "prompt_tokens": 831,
+ "completion_tokens": 1582,
+ "cost_usd": 0.0,
+ "seconds": 6.4
+}

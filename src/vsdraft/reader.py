@@ -1,6 +1,7 @@
 """Read documents into located pieces of text: PDF pages, CSV rows and sheet rows."""
 
 import csv
+import re
 from pathlib import Path
 
 import openpyxl
@@ -11,8 +12,11 @@ Documents = dict[str, dict[str, str]]  # file name -> location -> text
 
 def join_cells(cells) -> str:
     def show(value) -> str:
-        if isinstance(value, float) and value.is_integer():
-            value = int(value)
+        if isinstance(value, float):
+            if value.is_integer():
+                value = int(value)
+            elif re.fullmatch(r"[1-9]\d{0,2}\.\d{3}", str(value)):
+                value = f"{value}0"  # 1.125 would read as one thousand one hundred and twenty-five
         return "" if value is None else str(value)
 
     return " | ".join(show(cell) for cell in cells)
@@ -24,7 +28,11 @@ def read_document(path: Path) -> dict[str, str]:
         return {f"page {n}": page.extract_text() for n, page in enumerate(pages, 1)}
     if path.suffix == ".csv":
         with path.open(newline="", encoding="utf-8") as handle:
-            return {f"row {n}": join_cells(row) for n, row in enumerate(csv.reader(handle), 1)}
+            first = handle.readline()
+            handle.seek(0)
+            delimiter = ";" if first.count(";") > first.count(",") else ","
+            rows = csv.reader(handle, delimiter=delimiter)
+            return {f"row {n}": join_cells(row) for n, row in enumerate(rows, 1)}
     if path.suffix == ".xlsx":
         book = openpyxl.load_workbook(path, read_only=True, data_only=True)
         try:
@@ -38,8 +46,17 @@ def read_document(path: Path) -> dict[str, str]:
     raise ValueError(f"unsupported document type: {path.name}")
 
 
-def read_documents(folder: Path) -> Documents:
-    return {path.name: read_document(path) for path in sorted(folder.iterdir())}
+def read_documents(folder: Path, problems: list[str] | None = None) -> Documents:
+    """All documents of a folder. With `problems`, a bad file is named there and skipped."""
+    documents = {}
+    for path in sorted(folder.iterdir()):
+        try:
+            documents[path.name] = read_document(path)
+        except Exception as error:  # parsers raise many unrelated types
+            if problems is None:
+                raise
+            problems.append(f"{path.name}: {type(error).__name__}: {error}")
+    return documents
 
 
 def _squash(text: str) -> str:

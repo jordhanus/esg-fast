@@ -1,0 +1,7 @@
+{
+ "text": "{\"claims\": [{\"measure\": \"item.staff\", \"document\": \"hr_overzicht.xlsx\", \"location\": \"Personeel!row 2\", \"quote\": \"vast | vrouw | 17\", \"amount\": \"17\", \"text\": null, \"flag\": null, \"unit\": null, \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": \"permanent\", \"gender\": \"female\"}, {\"measure\": \"item.staff\", \"document\": \"hr_overzicht.xlsx\", \"location\": \"Personeel!row 3\", \"quote\": \"vast | man | 19\", \"amount\": \"19\", \"text\": null, \"flag\": null, \"unit\": null, \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": \"permanent\", \"gender\": \"male\"}, {\"measure\": \"item.staff\", \"document\": \"hr_overzicht.xlsx\", \"location\": \"Personeel!row 4\", \"quote\": \"tijdelijk | vrouw | 4\", \"amount\": \"4\", \"text\": null, \"flag\": null, \"unit\": null, \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": \"temporary\", \"gender\": \"female\"}, {\"measure\": \"item.staff\", \"document\": \"hr_overzicht.xlsx\", \"location\": \"Personeel!row 5\", \"quote\": \"tijdelijk | man | 2\", \"amount\": \"2\", \"text\": null, \"flag\": null, \"unit\": null, \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": \"temporary\", \"gender\": \"male\"}]}",
+ "prompt_tokens": 1100,
+ "completion_tokens": 4024,
+ "cost_usd": 0.0,
+ "seconds": 19.0
+}

@@ -1,0 +1,7 @@
+{
+ "text": "{\"claims\": [{\"measure\": \"b9.accidents_number\", \"document\": \"hr_overzicht.xlsx\", \"location\": \"Opleiding en veiligheid!row 2\", \"quote\": \"Registreerbare arbeidsongevallen | 2\", \"amount\": \"2\", \"text\": null, \"flag\": null, \"unit\": null, \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": null, \"gender\": null}, {\"measure\": \"b9.fatalities\", \"document\": \"hr_overzicht.xlsx\", \"location\": \"Opleiding en veiligheid!row 3\", \"quote\": \"Dodelijke arbeidsongevallen | 0\", \"amount\": \"0\", \"text\": null, \"flag\": null, \"unit\": null, \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": null, \"gender\": null}]}",
+ "prompt_tokens": 921,
+ "completion_tokens": 1540,
+ "cost_usd": 0.0,
+ "seconds": 4.7
+}

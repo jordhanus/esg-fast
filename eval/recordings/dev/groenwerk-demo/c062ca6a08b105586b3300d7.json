@@ -1,0 +1,7 @@
+{
+ "text": "{\"claims\": [{\"measure\": \"b9.accidents_number\", \"document\": \"personeel.xlsx\", \"location\": \"Opleiding en veiligheid!row 2\", \"quote\": \"Registreerbare arbeidsongevallen | 1\", \"amount\": \"1\", \"text\": null, \"flag\": null, \"unit\": null, \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": null, \"gender\": null}]}",
+ "prompt_tokens": 880,
+ "completion_tokens": 1434,
+ "cost_usd": 0.0,
+ "seconds": 5.4
+}

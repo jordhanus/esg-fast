@@ -1,0 +1,7 @@
+{
+ "text": "{\"claims\": [{\"measure\": \"item.staff\", \"document\": \"hr.xlsx\", \"location\": \"Headcount!row 2\", \"quote\": \"permanent | female | 4\", \"amount\": \"4\", \"text\": null, \"flag\": null, \"unit\": null, \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": \"permanent\", \"gender\": \"female\"}, {\"measure\": \"item.staff\", \"document\": \"hr.xlsx\", \"location\": \"Headcount!row 3\", \"quote\": \"permanent | male | 3\", \"amount\": \"3\", \"text\": null, \"flag\": null, \"unit\": null, \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": \"permanent\", \"gender\": \"male\"}, {\"measure\": \"item.staff\", \"document\": \"hr.xlsx\", \"location\": \"Headcount!row 4\", \"quote\": \"temporary | female | 0\", \"amount\": \"0\", \"text\": null, \"flag\": null, \"unit\": null, \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": \"temporary\", \"gender\": \"female\"}, {\"measure\": \"item.staff\", \"document\": \"hr.xlsx\", \"location\": \"Headcount!row 5\", \"quote\": \"temporary | male | 1\", \"amount\": \"1\", \"text\": null, \"flag\": null, \"unit\": null, \"year\": null, \"renewable\": null, \"hazardous\": null, \"treatment\": null, \"contract\": \"temporary\", \"gender\": \"male\"}]}",
+ "prompt_tokens": 993,
+ "completion_tokens": 2669,
+ "cost_usd": 0.0,
+ "seconds": 11.0
+}

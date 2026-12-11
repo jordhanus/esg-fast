@@ -1,0 +1,7 @@
+{
+ "text": "{\"claims\": [{\"amount\": \"82\", \"contract\": null, \"document\": \"personeel.xlsx\", \"flag\": null, \"gender\": null, \"hazardous\": null, \"location\": \"Opleiding en veiligheid!row 3\", \"measure\": \"b10.collective_bargaining_pct\", \"quote\": \"Dekking collectieve arbeidsovereenkomst (%) | 82\", \"renewable\": null, \"text\": null, \"treatment\": null, \"unit\": \"%\", \"year\": null}, {\"amount\": null, \"contract\": null, \"document\": \"personeel.xlsx\", \"flag\": true, \"gender\": null, \"hazardous\": null, \"location\": \"Opleiding en veiligheid!row 4\", \"measure\": \"b10.minimum_wage_met\", \"quote\": \"Alle lonen minstens het minimumloon | ja\", \"renewable\": null, \"text\": null, \"treatment\": null, \"unit\": null, \"year\": null}, {\"amount\": \"286\", \"contract\": null, \"document\": \"personeel.xlsx\", \"flag\": null, \"gender\": null, \"hazardous\": null, \"location\": \"Opleiding en veiligheid!row 5\", \"measure\": \"item.training_hours\", \"quote\": \"Totaal opleidingsuren | 286\", \"renewable\": null, \"text\": null, \"treatment\": null, \"unit\": null, \"year\": null}]}",
+ "prompt_tokens": 814,
+ "completion_tokens": 3630,
+ "cost_usd": 0.0,
+ "seconds": 10.2
+}

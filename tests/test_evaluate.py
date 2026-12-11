@@ -1,11 +1,23 @@
 """TEST-9 and TEST-10: baseline and evaluation gate (REQ-8, REQ-9)."""
 
 import copy
+import json
 import socket
 
 from vsdraft import baseline
 from vsdraft.companies import SETS, load_companies
-from vsdraft.evaluate import ACCEPTED, LIMITS, REPORT, evaluate, regressions, render
+from vsdraft.evaluate import (
+    ACCEPTED,
+    LIMITS,
+    MODEL_ACCEPTED,
+    MODEL_REPORT,
+    REPORT,
+    evaluate,
+    main,
+    model_run,
+    regressions,
+    render,
+)
 from vsdraft.reader import read_documents
 
 
@@ -54,3 +66,19 @@ def test_gate_flags_changed_test_data():
 def test_accepted_scores_and_report_are_committed_and_current():
     assert ACCEPTED.exists()
     assert REPORT.read_text("utf-8") == render(evaluate())
+
+
+def test_model_scores_replay_offline_and_match_the_committed_report():
+    scores, report = model_run()  # a changed prompt or document has no recording and fails
+    assert report == MODEL_REPORT.read_text("utf-8")
+    assert regressions(scores, json.loads(MODEL_ACCEPTED.read_text("utf-8"))) == []
+
+
+def test_a_lowered_model_score_fails_the_gate(monkeypatch, tmp_path):
+    accepted = json.loads(MODEL_ACCEPTED.read_text("utf-8"))
+    accepted["heldout"]["overall"]["correct"] += 1
+    higher = tmp_path / "accepted_model.json"
+    higher.write_text(json.dumps(accepted), "utf-8")
+    monkeypatch.setattr("vsdraft.evaluate.MODEL_ACCEPTED", higher)
+    monkeypatch.setattr("vsdraft.evaluate.write_report", lambda *args: None)
+    assert main([]) == 1

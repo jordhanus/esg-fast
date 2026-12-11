@@ -1,0 +1,7 @@
+{
+ "text": "{\"claims\": [{\"amount\": \"9\", \"contract\": \"permanent\", \"document\": \"mensen.xlsx\", \"flag\": null, \"gender\": \"female\", \"hazardous\": null, \"location\": \"Mensen!row 2\", \"measure\": \"item.staff\", \"quote\": \"onbepaalde duur | vrouwen | 9\", \"renewable\": null, \"text\": null, \"treatment\": null, \"unit\": null, \"year\": null}, {\"amount\": \"12\", \"contract\": \"permanent\", \"document\": \"mensen.xlsx\", \"flag\": null, \"gender\": \"male\", \"hazardous\": null, \"location\": \"Mensen!row 3\", \"measure\": \"item.staff\", \"quote\": \"onbepaalde duur | mannen | 12\", \"renewable\": null, \"text\": null, \"treatment\": null, \"unit\": null, \"year\": null}, {\"amount\": \"2\", \"contract\": \"temporary\", \"document\": \"mensen.xlsx\", \"flag\": null, \"gender\": \"female\", \"hazardous\": null, \"location\": \"Mensen!row 4\", \"measure\": \"item.staff\", \"quote\": \"bepaalde duur | vrouwen | 2\", \"renewable\": null, \"text\": null, \"treatment\": null, \"unit\": null, \"year\": null}]}",
+ "prompt_tokens": 1345,
+ "completion_tokens": 9069,
+ "cost_usd": 0.0,
+ "seconds": 25.2
+}
