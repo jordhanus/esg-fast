@@ -23,7 +23,7 @@ class Settings(BaseModel):
 
     model: str
     temperature: float = 0
-    max_tokens: int = 8000
+    max_tokens: int = 32000
 
 
 class Reply(BaseModel):

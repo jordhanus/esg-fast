@@ -135,3 +135,7 @@ def test_headcount_and_training_average():
     for datapoint in ("b1.employee_count", "b10.training_hours_avg"):
         assert found[datapoint].status == "conflict"
         assert {e.document for e in found[datapoint].evidence} >= {"profile.pdf", "hr.xlsx"}
+
+
+def test_brackets_around_a_location_are_dropped():
+    assert claim("b1.turnover", "profile.pdf", "[page 1]", "Employees: 9").location == "page 1"

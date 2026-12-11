@@ -3,7 +3,7 @@
 import re
 from typing import Literal
 
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel, ConfigDict, field_validator
 
 from vsdraft.reader import Documents, contains
 
@@ -27,6 +27,12 @@ class Claim(BaseModel):
     treatment: Literal["recycling", "reuse", "disposal", "incineration", "other"] | None = None
     contract: Literal["permanent", "temporary"] | None = None
     gender: Literal["female", "male", "other"] | None = None
+
+    @field_validator("location")
+    @classmethod
+    def unlabelled(cls, location: str) -> str:
+        """Models tend to copy the brackets that mark a location in the prompt."""
+        return location.strip().removeprefix("[").removesuffix("]")
 
 
 class Claims(BaseModel):
